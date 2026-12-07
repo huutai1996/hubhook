@@ -1,0 +1,28 @@
+[    2823ms] [INFO] {browserVersion: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36…KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36} {file: /index.js} {_label: INFO} storeTid: no auth token, leaving existing TID in place @ https://edition.cnn.com/:24072
+[    3027ms] [LOG] AdFuelError event fired: CustomEvent @ https://edition.cnn.com/media/sites/js/bundles/cnn-edition-adfuel-body-f5f29a92b42af7c045a57b85f77667e4f871a89098f7fff2468fd5b7c9fcd250.min.js:1
+[    4013ms] [LOG] CEP Topic Collection:  [Object, Object, Object] @ https://edition.cnn.com/media/sites/js/bundles/cnn-edition-adfuel-41088f557462fde981445fa7055f73bbcdce93fe0dfe99c13ecc14d127167bd6.min.js:1
+[    4396ms] [ERROR] Access to XMLHttpRequest at 'https://ib.adnxs.com/getuidj?gdpr=0' from origin 'https://edition.cnn.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://edition.cnn.com/:1
+[    4396ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://ib.adnxs.com/getuidj?gdpr=0:1
+[    4510ms] [LOG] Ad Slots:  {active: Array(1), adSlots: Array(1)} @ https://edition.cnn.com/media/sites/js/bundles/cnn-edition-adfuel-41088f557462fde981445fa7055f73bbcdce93fe0dfe99c13ecc14d127167bd6.min.js:1
+[    4513ms] [WARNING] [GPT] PubAdsService.setTargeting is deprecated, use googletag.setConfig({targeting: ...}) instead.
+https://goo.gle/gpt-message#170 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612010401/pubads_impl.js?cb=128850022:23
+[    4514ms] [LOG] Ad Slots:  {active: Array(1), adSlots: Array(2)} @ https://edition.cnn.com/media/sites/js/bundles/cnn-edition-adfuel-41088f557462fde981445fa7055f73bbcdce93fe0dfe99c13ecc14d127167bd6.min.js:1
+[    4515ms] [LOG] Ad Slots:  {active: Array(1), adSlots: Array(3)} @ https://edition.cnn.com/media/sites/js/bundles/cnn-edition-adfuel-41088f557462fde981445fa7055f73bbcdce93fe0dfe99c13ecc14d127167bd6.min.js:1
+[    4578ms] [LOG] Ad Slots:  {active: Array(1), adSlots: Array(4)} @ https://edition.cnn.com/media/sites/js/bundles/cnn-edition-adfuel-41088f557462fde981445fa7055f73bbcdce93fe0dfe99c13ecc14d127167bd6.min.js:1
+[    4688ms] [ERROR] Failed to load resource: the server responded with a status of 451 () @ https://api.rlcdn.com/api/identity/envelope?pid=13452:1
+[    4975ms] [LOG] Ad Slots:  {active: Array(1), adSlots: Array(5)} @ https://cadmus.script.ac/d2uap9jskdzp2/script.js:1
+[    5455ms] [LOG] Ad Slots:  {active: Array(1), adSlots: Array(6)} @ https://cadmus.script.ac/d2uap9jskdzp2/script.js:1
+[    5637ms] [WARNING] {browserVersion: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36…KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36} {file: /index.js} {event: experience_execute_missing_context, _label: WARN} experienceExecute: missing context @ https://edition.cnn.com/:24072
+[    6852ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ https://cadmus.script.ac/d2uap9jskdzp2/script.js:1
+[    6866ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ https://cadmus.script.ac/d2uap9jskdzp2/script.js:1
+[    6977ms] [LOG] MMSmartStreaming- Web SDK 2.2.1 @ https://cadmus.script.ac/d2uap9jskdzp2/script.js:1
+[    7025ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ https://cadmus.script.ac/d2uap9jskdzp2/script.js:1
+[    7218ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ https://cadmus.script.ac/d2uap9jskdzp2/script.js:1
+[    7562ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ https://cadmus.script.ac/d2uap9jskdzp2/script.js:1
+[    7811ms] [ERROR] Access to XMLHttpRequest at 'https://googleads.g.doubleclick.net/xbbe/pixel?d=CJCFFBCFkF4Y0Kut6gIwAQ&v=APEucNXOnH_P9xIRb4OTO861CdoaO6u179hljmenC3LAffhLBw3hZdAsTkDwF_fXKOFIunsWWHdhQkIoioru5SOks7J1LcrYhg' from origin 'https://edition.cnn.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://edition.cnn.com/:1
+[    7812ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://googleads.g.doubleclick.net/xbbe/pixel?d=CJCFFBCFkF4Y0Kut6gIwAQ&v=APEucNXOnH_P9xIRb4OTO861CdoaO6u179hljmenC3LAffhLBw3hZdAsTkDwF_fXKOFIunsWWHdhQkIoioru5SOks7J1LcrYhg:1
+[    7886ms] [WARNING] [GPT] Slot ad_rect_btf_01 rendered inside of the viewport.
+https://goo.gle/gpt-message#169 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612010401/pubads_impl.js?cb=128850022:23
+[    9103ms] [WARNING] This ad's html cannot be accessed using the getHtml method on googletag.Slot. Returning the empty string instead. @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612010401/pubads_impl.js?cb=128850022:23
+[    9103ms] [WARNING] This ad's html cannot be accessed using the getHtml method on googletag.Slot. Returning the empty string instead. @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612010401/pubads_impl.js?cb=128850022:23
+[    9103ms] [WARNING] This ad's html cannot be accessed using the getHtml method on googletag.Slot. Returning the empty string instead. @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612010401/pubads_impl.js?cb=128850022:23

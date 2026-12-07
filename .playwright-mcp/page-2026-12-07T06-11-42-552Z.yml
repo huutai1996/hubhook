@@ -1,0 +1,1778 @@
+- generic [active] [ref=e1]:
+  - banner:
+    - generic [ref=e2]:
+      - generic [ref=e6]:
+        - iframe [ref=e9]
+        - generic [ref=e10]:
+          - generic [ref=e11]: Advertisement
+          - generic [ref=e12] [cursor=pointer]: Ad Feedback
+      - navigation [ref=e14]:
+        - generic [ref=e16]:
+          - generic [ref=e17]:
+            - generic [ref=e18]:
+              - button "Open Menu Icon" [ref=e19]
+              - link "CNN logo" [ref=e23] [cursor=pointer]:
+                - /url: https://edition.cnn.com
+              - navigation [ref=e28]:
+                - generic [ref=e29]:
+                  - link "US" [ref=e31] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/us
+                  - link "World" [ref=e33] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/world
+                  - link "Politics" [ref=e35] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/politics
+                  - link "Business" [ref=e37] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/business
+                  - link "Health" [ref=e39] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/health
+                  - link "Entertainment" [ref=e41] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/entertainment
+                  - link "Style" [ref=e43] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/style
+                  - link "Travel" [ref=e45] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/travel
+                  - button "More" [ref=e47] [cursor=pointer]
+            - generic [ref=e48]:
+              - link "Watch" [ref=e49] [cursor=pointer]:
+                - /url: https://edition.cnn.com/watch
+              - link "Listen" [ref=e50] [cursor=pointer]:
+                - /url: https://edition.cnn.com/audio
+              - button "Search Icon" [ref=e51]
+              - navigation "User Account Nav" [ref=e55]:
+                - link "User Account Log In Button" [ref=e57] [cursor=pointer]: Sign in
+          - separator [ref=e58]
+  - generic [ref=e59]:
+    - main [ref=e62]:
+      - generic [ref=e66]:
+        - generic [ref=e68]:
+          - generic [ref=e69]:
+            - generic [ref=e72]:
+              - list [ref=e76]:
+                - listitem [ref=e77]:
+                  - link [ref=e78] [cursor=pointer]:
+                    - /url: /2026/12/06/middleeast/israel-coalition-government-netanyahu-eisenkot-intl
+                    - generic [ref=e80]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "Israeli Prime Minister Benjamin Netanyahu, and lawmaker Gadi Eisenkot, pose for a group photo after the swearing-in ceremony for Israeli lawmakers at the Knesset, Israel's parliament, in Jerusalem, Tuesday, Nov. 10, 2026."
+                  - link "Netanyahu on course to be ousted as Gadi Eisenkot says he’s ready to form a new government Eisenkot's new government must first win a crucial vote of confidence in parliament" [ref=e81] [cursor=pointer]:
+                    - /url: /2026/12/06/middleeast/israel-coalition-government-netanyahu-eisenkot-intl
+                    - generic [ref=e82]:
+                      - generic [ref=e83]: Netanyahu on course to be ousted as Gadi Eisenkot says he’s ready to form a new government
+                      - generic [ref=e85]: Eisenkot's new government must first win a crucial vote of confidence in parliament
+                - listitem [ref=e86]:
+                  - link "See Eisenkot’s announcement 0:26" [ref=e87] [cursor=pointer]:
+                    - /url: /2026/12/06/world/video/gadi-eisenkot-announces-new-israeli-government-digvid-vrtc
+                    - generic [ref=e89]:
+                      - generic [ref=e90]: See Eisenkot’s announcement
+                      - generic [ref=e91]: 0:26
+                - listitem [ref=e93]:
+                  - 'link "‘Significant news’: Correspondent breaks down what’s next for Eisenkot 6:22" [ref=e94] [cursor=pointer]':
+                    - /url: /2026/12/06/world/video/eisenkot-forms-israeli-government-intldsk-digivid
+                    - generic [ref=e96]:
+                      - generic [ref=e97]: "‘Significant news’: Correspondent breaks down what’s next for Eisenkot"
+                      - generic [ref=e98]: 6:22
+              - list [ref=e103]:
+                - listitem [ref=e104]:
+                  - link [ref=e105] [cursor=pointer]:
+                    - /url: /2026/12/06/politics/chuck-schumer-retires-senator
+                    - generic [ref=e107]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "Senate Minority Leader Chuck Schumer (D-NY) stands for a portrait with the New York City skyline in the background, after a press conference on December 6, 2026 in New York City. This morning, Schumer announced he will not be seeking reelection in 2028. Schumer, who will be Senate majority leader next year, has served in congress since 1981."
+                  - link "Chuck Schumer to retire in 2028, ending nearly half-century career in politics It's a seismic move in Democratic politics and will jumpstart intense jockeying to replace him" [ref=e108] [cursor=pointer]:
+                    - /url: /2026/12/06/politics/chuck-schumer-retires-senator
+                    - generic [ref=e109]:
+                      - generic [ref=e110]: Chuck Schumer to retire in 2028, ending nearly half-century career in politics
+                      - generic [ref=e112]: It's a seismic move in Democratic politics and will jumpstart intense jockeying to replace him
+                - listitem [ref=e113]:
+                  - link "Analysis Schumer’s move pushes Alexandria Ocasio-Cortez into 2028 choice" [ref=e114] [cursor=pointer]:
+                    - /url: /2026/12/07/politics/chuck-schumer-retire-aoc-senate
+                    - generic [ref=e116]:
+                      - generic [ref=e117]: Analysis
+                      - generic [ref=e118]: Schumer’s move pushes Alexandria Ocasio-Cortez into 2028 choice
+                - listitem [ref=e119]:
+                  - 'link "‘There was no way I could even think of retiring’: Schumer on Trump-era politics 1:45" [ref=e120] [cursor=pointer]':
+                    - /url: /2026/12/06/politics/video/cnn-senate-chuck-schumer-retire-2028-push-maga-out-for-good-digvid
+                    - generic [ref=e122]:
+                      - generic [ref=e123]: "‘There was no way I could even think of retiring’: Schumer on Trump-era politics"
+                      - generic [ref=e124]: 1:45
+              - list [ref=e129]:
+                - listitem [ref=e130]:
+                  - link [ref=e131] [cursor=pointer]:
+                    - /url: /2026/12/06/politics/fighter-jet-strait-of-hormuz-downed-friendly-fire
+                    - generic [ref=e133]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "A US Air Force Thunderbird F-16 performs an afterburner pass during the \"Salute to America 250\" Fourth of July celebrations over the National Mall on July 04, 2026 in Washington, DC."
+                  - link "US military says friendly fire likely downed fighter jet near Strait of Hormuz The incident, which happened Friday, sparked a successful rescue operation for the stricken pilot" [ref=e134] [cursor=pointer]:
+                    - /url: /2026/12/06/politics/fighter-jet-strait-of-hormuz-downed-friendly-fire
+                    - generic [ref=e135]:
+                      - generic [ref=e136]: US military says friendly fire likely downed fighter jet near Strait of Hormuz
+                      - generic [ref=e138]: The incident, which happened Friday, sparked a successful rescue operation for the stricken pilot
+                - listitem [ref=e139]:
+                  - 'link "Republicans weigh a final act in power: Restricting Iran war funding" [ref=e140] [cursor=pointer]':
+                    - /url: /2026/12/06/politics/republicans-iran-war-funding-deal
+                - listitem [ref=e144]:
+                  - link "Tehran is still bustling, but the cost of war is everywhere" [ref=e145] [cursor=pointer]:
+                    - /url: /2026/12/06/middleeast/tehran-war-us-daily-life-intl
+            - generic [ref=e151]:
+              - list [ref=e155]:
+                - listitem [ref=e156]:
+                  - generic [ref=e162]:
+                    - generic [ref=e164] [cursor=pointer]
+                    - group "video player" [ref=e169]
+                  - link "Catch up on today’s global news" [ref=e170] [cursor=pointer]:
+                    - /url: /videos/fast/cnni-fast
+              - generic [ref=e174]:
+                - heading "Developing" [level=2] [ref=e176]
+                - list [ref=e179]:
+                  - listitem [ref=e180]:
+                    - link "1 hr ago A Russian firm claims it has turned pigeons into drones. The science – and ethics – are dubious" [ref=e181] [cursor=pointer]:
+                      - /url: /2026/12/07/europe/russia-neiry-pigeon-drones-intl
+                      - time [ref=e182]: 1 hr ago
+                      - generic [ref=e183]: A Russian firm claims it has turned pigeons into drones. The science – and ethics – are dubious
+              - generic [ref=e185]:
+                - heading "Across Our Coverage" [level=2] [ref=e187]
+                - list [ref=e190]:
+                  - listitem [ref=e191]:
+                    - link "The College Football Playoff National Championship Trophy sits on the field during an NCAA college football game between SMU and Wake Forest, on November 14, 2026, in Dallas. Sports | Analysis" [ref=e192] [cursor=pointer]:
+                      - /url: /2026/12/06/sport/college-football-playoff-set-agree
+                      - generic [ref=e194]:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - img "The College Football Playoff National Championship Trophy sits on the field during an NCAA college football game between SMU and Wake Forest, on November 14, 2026, in Dallas."
+                          - generic: Sports | Analysis
+                    - link "The college football playoff is set. Can’t we all just agree? Thankfully not" [ref=e197] [cursor=pointer]:
+                      - /url: /2026/12/06/sport/college-football-playoff-set-agree
+                  - listitem [ref=e201]:
+                    - link [ref=e202] [cursor=pointer]:
+                      - /url: /2026/12/05/entertainment/taylor-swift-pregnant
+                      - generic [ref=e204]:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - img "Singer Taylor Swift, who will receive the Sherry Lansing Leadership Award, attends The Hollywood Reporter's Women in Entertainment Gala in Beverly Hills, California, US, December 2, 2026."
+                    - link "Entertainment The Taylor Swift pregnancy discourse is finally here" [ref=e205] [cursor=pointer]:
+                      - /url: /2026/12/05/entertainment/taylor-swift-pregnant
+                      - generic [ref=e207]:
+                        - generic [ref=e208]: Entertainment
+                        - generic [ref=e209]: The Taylor Swift pregnancy discourse is finally here
+                  - listitem [ref=e210]:
+                    - link [ref=e211] [cursor=pointer]:
+                      - /url: /2026/12/06/sport/manchester-united-collapse-fan-warning-sign
+                      - generic [ref=e213]:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - img "Police attempt to push protesters back as they gather outside the Manchester United's training ground on December 5, 2026."
+                    - link "Sports Why Manchester United’s fan revolt is a warning sign for all of soccer" [ref=e214] [cursor=pointer]:
+                      - /url: /2026/12/06/sport/manchester-united-collapse-fan-warning-sign
+                      - generic [ref=e216]:
+                        - generic [ref=e217]: Sports
+                        - generic [ref=e218]: Why Manchester United’s fan revolt is a warning sign for all of soccer
+                  - listitem [ref=e219]:
+                    - link [ref=e220] [cursor=pointer]:
+                      - /url: /2026/12/06/entertainment/video/snl-alum-return-to-spoof-jensen-huangs-senate-hearing-vrtc
+                      - generic [ref=e222]:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - img "SNLHuangClean2.jpg"
+                    - link "Entertainment ‘SNL’ alum return to spoof Jensen Huang’s Senate hearing 0:54" [ref=e223] [cursor=pointer]:
+                      - /url: /2026/12/06/entertainment/video/snl-alum-return-to-spoof-jensen-huangs-senate-hearing-vrtc
+                      - generic [ref=e225]:
+                        - generic [ref=e226]: Entertainment
+                        - generic [ref=e227]: ‘SNL’ alum return to spoof Jensen Huang’s Senate hearing
+                        - generic [ref=e228]: 0:54
+          - generic [ref=e231]:
+            - iframe [ref=e234]
+            - generic [ref=e235]:
+              - generic [ref=e236]: Advertisement
+              - generic [ref=e237] [cursor=pointer]: Ad Feedback
+        - generic [ref=e240]:
+          - generic [ref=e241]:
+            - generic [ref=e244]:
+              - list [ref=e248]:
+                - listitem [ref=e249]:
+                  - link [ref=e250] [cursor=pointer]:
+                    - /url: /2026/12/07/europe/russia-neiry-pigeon-drones-intl
+                    - generic [ref=e252]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "Pigeons walk in Moscow, with the Russian Foreign Ministry headquarters seen in distance, on July 10, 2026."
+                  - link "A Russian firm claims it has turned pigeons into drones. The science – and ethics – are dubious A Moscow-based firm says its remotely controlled 'biodrones' are fit for environmental and industrial inspections and search-and-rescue operations" [ref=e253] [cursor=pointer]:
+                    - /url: /2026/12/07/europe/russia-neiry-pigeon-drones-intl
+                    - generic [ref=e254]:
+                      - generic [ref=e255]: A Russian firm claims it has turned pigeons into drones. The science – and ethics – are dubious
+                      - generic [ref=e257]: A Moscow-based firm says its remotely controlled 'biodrones' are fit for environmental and industrial inspections and search-and-rescue operations
+                - listitem [ref=e258]:
+                  - link "Putin misled about battlefield situation, says CIA director" [ref=e259] [cursor=pointer]:
+                    - /url: /2026/12/06/europe/putin-misled-cia-director-says-intl
+                - listitem [ref=e263]:
+                  - link "Estonian PM on whether the Trump administration is united in dealing with Putin 1:17" [ref=e264] [cursor=pointer]:
+                    - /url: /2026/12/06/world/video/estonian-prime-minister-kristen-michal-trump-russia-digvid-vrtc
+                    - generic [ref=e266]:
+                      - generic [ref=e267]: Estonian PM on whether the Trump administration is united in dealing with Putin
+                      - generic [ref=e268]: 1:17
+              - list [ref=e273]:
+                - listitem [ref=e274]:
+                  - link [ref=e275] [cursor=pointer]:
+                    - /url: /2026/12/06/politics/white-house-tiktok-settlement-trump-renovation-projects
+                    - generic [ref=e277]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "The US Capitol is seen through a mockup of President Donald Trump's proposed Triumphal Arch at the Great American State Fair on the National Mall, in Washington, DC on June 30, 2026."
+                  - link "White House is using TikTok settlement money to pay for Trump’s DC construction projects The Trump administration is using money from legal settlements, including one with TikTok over children's privacy, to fund the president's DC beautification projects, according to multiple news reports and statements from officials" [ref=e278] [cursor=pointer]:
+                    - /url: /2026/12/06/politics/white-house-tiktok-settlement-trump-renovation-projects
+                    - generic [ref=e279]:
+                      - generic [ref=e280]: White House is using TikTok settlement money to pay for Trump’s DC construction projects
+                      - generic [ref=e282]: The Trump administration is using money from legal settlements, including one with TikTok over children's privacy, to fund the president's DC beautification projects, according to multiple news reports and statements from officials
+              - list [ref=e286]:
+                - listitem [ref=e287]:
+                  - link [ref=e288] [cursor=pointer]:
+                    - /url: /2026/12/06/us/liberal-kansas-midterm-election-results-ice-arrests
+                  - 'link "In a newly blue part of the heartland, residents hash out why – and what’s next In a bustling student lounge in Liberal, Kansas, a Friendsgiving event was in full swing when Angelica Gutierrez stopped a younger peer to ask: ''Did you vote?''" [ref=e291] [cursor=pointer]':
+                    - /url: /2026/12/06/us/liberal-kansas-midterm-election-results-ice-arrests
+                    - generic [ref=e292]:
+                      - generic [ref=e293]: In a newly blue part of the heartland, residents hash out why – and what’s next
+                      - generic [ref=e295]: "In a bustling student lounge in Liberal, Kansas, a Friendsgiving event was in full swing when Angelica Gutierrez stopped a younger peer to ask: 'Did you vote?'"
+                - listitem [ref=e296]:
+                  - link "Analysis The surprising midterm wins that could signal a tipping point in 2028" [ref=e297] [cursor=pointer]:
+                    - /url: /2026/12/06/politics/democrats-midterms-sun-belt-voters
+                    - generic [ref=e299]:
+                      - generic [ref=e300]: Analysis
+                      - generic [ref=e301]: The surprising midterm wins that could signal a tipping point in 2028
+            - generic [ref=e305]:
+              - heading "More top stories" [level=2] [ref=e307]
+              - list [ref=e310]:
+                - listitem [ref=e311]:
+                  - link [ref=e312] [cursor=pointer]:
+                    - /url: /2026/12/06/politics/video/new-white-house-press-secretary-says-trump-wants-a-fighter-in-the-briefing-room-digvid-vrtc
+                    - generic [ref=e314]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "23221546 - NewWHPressSec.00_00_34_11.Still001.jpg"
+                        - generic: 1:27
+                  - link "New White House press secretary says Trump wants a ‘fighter’ in the briefing room" [ref=e315] [cursor=pointer]:
+                    - /url: /2026/12/06/politics/video/new-white-house-press-secretary-says-trump-wants-a-fighter-in-the-briefing-room-digvid-vrtc
+                - listitem [ref=e319]:
+                  - link [ref=e320] [cursor=pointer]:
+                    - /url: /2026/12/06/politics/alito-and-thomas-voting-proof-of-citizenship
+                    - generic [ref=e322]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "Supreme Court Associate Justices Samuel Alito and Clarence Thomas attend President Donald Trump's inauguration ceremonies in the US Capitol on January 20, 2025."
+                  - link "Proof of citizenship case puts Thomas and Alito’s influence to the test" [ref=e323] [cursor=pointer]:
+                    - /url: /2026/12/06/politics/alito-and-thomas-voting-proof-of-citizenship
+                - listitem [ref=e327]:
+                  - link [ref=e328] [cursor=pointer]:
+                    - /url: /2026/12/06/politics/blanche-doj-no-evidence-nvidia-huang
+                    - generic [ref=e330]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "Attorney General Todd Blanche during a press conference in Washington, DC, on November 24, 2026."
+                  - link "Blanche says there is no evidence Huang or Nvidia broke laws as lawmakers continue to cast doubts over the company" [ref=e331] [cursor=pointer]:
+                    - /url: /2026/12/06/politics/blanche-doj-no-evidence-nvidia-huang
+                - listitem [ref=e335]:
+                  - link [ref=e336] [cursor=pointer]:
+                    - /url: /2026/12/06/weather/arkansas-tornado-storm-threat
+                  - link "Dozens injured after tornado tears through Siloam Springs, Arkansas, prompting a state of emergency" [ref=e339] [cursor=pointer]:
+                    - /url: /2026/12/06/weather/arkansas-tornado-storm-threat
+                - listitem [ref=e343]:
+                  - link [ref=e344] [cursor=pointer]:
+                    - /url: /2026/12/06/us/fort-hood-gunman-nidal-hasan-timeline
+                    - generic [ref=e346]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "First responders prepare the wounded for transport in waiting ambulances outside Fort Hood's Soldier Readiness Processing Center, after a mass shooting at the military base November 5, 2009."
+                  - link "Fort Hood gunman Nidal Hasan is dead in first US military execution in 65 years. A timeline of the case" [ref=e347] [cursor=pointer]:
+                    - /url: /2026/12/06/us/fort-hood-gunman-nidal-hasan-timeline
+                - listitem [ref=e351]:
+                  - link [ref=e352] [cursor=pointer]:
+                    - /url: /2026/12/06/india/india-delimitation-bill-explained-intl-hnk
+                    - generic [ref=e354]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "A meeting of India's Congress Parliamentary Party (CPP) takes place inside the central hall of Parliament in New Delhi, 15 May 2004."
+                  - link "India’s plan to supersize its parliament has sparked fears for its democracy. What to know" [ref=e355] [cursor=pointer]:
+                    - /url: /2026/12/06/india/india-delimitation-bill-explained-intl-hnk
+            - generic [ref=e360]:
+              - generic [ref=e362]:
+                - iframe [ref=e365]
+                - generic [ref=e366]:
+                  - generic [ref=e367]: Advertisement
+                  - generic [ref=e368] [cursor=pointer]: Ad Feedback
+              - generic [ref=e371]:
+                - heading "Weekend Read" [level=2] [ref=e373]
+                - generic [ref=e377]:
+                  - link [ref=e378] [cursor=pointer]:
+                    - /url: /2026/12/06/business/elon-musk-humanoid-robot-problem
+                    - generic [ref=e380]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "Optimus, a robot created by Tesla during a launch event for the Model Y L variant in Mumbai, India, on April 22, 2026."
+                  - link "Business Elon Musk’s robot army would be his most ambitious plan yet. And maybe his biggest mistake" [ref=e381] [cursor=pointer]:
+                    - /url: /2026/12/06/business/elon-musk-humanoid-robot-problem
+                    - generic [ref=e382]:
+                      - generic [ref=e383]: Business
+                      - generic [ref=e386]: Elon Musk’s robot army would be his most ambitious plan yet. And maybe his biggest mistake
+          - generic [ref=e389]:
+            - iframe [ref=e392]
+            - generic [ref=e393]:
+              - generic [ref=e394]: Advertisement
+              - generic [ref=e395] [cursor=pointer]: Ad Feedback
+        - generic [ref=e398]:
+          - generic [ref=e399]:
+            - list [ref=e406]:
+              - listitem [ref=e407]:
+                - link [ref=e408] [cursor=pointer]:
+                  - /url: /2026/12/05/entertainment/hate-holidays-fend-off-festivities-guide
+                  - generic [ref=e410]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "20261205-culture-bah-humbug-FINAL.jpg"
+                      - generic: Photo Illustration by Jason Lancaster/CNN/Netflix/Universal Pictures/Cinematograph AB/NBC/Metro-Goldwyn-Mayer/Getty Images
+                - link "Entertainment Love to hate the holidays? A guide to fending off the festivities Merry Spitemas! A naughty list of recommendations for what to watch, wear, read, eat, listen to and places to travel if you’re over the holidays already" [ref=e411] [cursor=pointer]:
+                  - /url: /2026/12/05/entertainment/hate-holidays-fend-off-festivities-guide
+                  - generic [ref=e412]:
+                    - generic [ref=e413]:
+                      - generic [ref=e414]: Entertainment
+                      - generic [ref=e415]: Love to hate the holidays? A guide to fending off the festivities
+                    - generic [ref=e416]: Merry Spitemas! A naughty list of recommendations for what to watch, wear, read, eat, listen to and places to travel if you’re over the holidays already
+            - list [ref=e423]:
+              - listitem [ref=e424]:
+                - link "2000570_1114_CC.jpg CNN Heroes" [ref=e425] [cursor=pointer]:
+                  - /url: /2026/12/05/world/cnn-hero-of-the-year-jaina-spagis-cats-of-san-bernardino-cnnheroes
+                  - generic [ref=e427]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "2000570_1114_CC.jpg"
+                      - generic: CNN Heroes
+                - link "Jaina Spagis, who offers a lifeline to San Bernardino’s cats suffering on the streets, is the 2026 CNN Hero of the Year" [ref=e430] [cursor=pointer]:
+                  - /url: /2026/12/05/world/cnn-hero-of-the-year-jaina-spagis-cats-of-san-bernardino-cnnheroes
+              - listitem [ref=e434]:
+                - link "Entertainment 1:40" [ref=e435] [cursor=pointer]:
+                  - /url: /2026/12/06/entertainment/video/cut-right-to-it-heres-why-americans-are-super-defensive-about-chain-restaurants
+                  - generic [ref=e437]:
+                    - generic:
+                      - generic: Entertainment
+                      - generic: 1:40
+                - link "Here’s why Americans are super defensive about chain restaurants" [ref=e440] [cursor=pointer]:
+                  - /url: /2026/12/06/entertainment/video/cut-right-to-it-heres-why-americans-are-super-defensive-about-chain-restaurants
+              - listitem [ref=e444]:
+                - 'link "THE FALL AND RISE OF REGGIE DINKINS -- \"Hulk Want Candy\" Episode 203 -- Pictured: Erika Alexander as Monica Reese-Dinkins Entertainment" [ref=e445] [cursor=pointer]':
+                  - /url: /2026/12/06/entertainment/erika-alexander-the-fall-and-rise-of-reggie-dinkins-cec
+                  - generic [ref=e447]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - 'img "THE FALL AND RISE OF REGGIE DINKINS -- \"Hulk Want Candy\" Episode 203 -- Pictured: Erika Alexander as Monica Reese-Dinkins"'
+                      - generic: Entertainment
+                - link "This ’90s sitcom legend is back and ready to have the last laugh" [ref=e450] [cursor=pointer]:
+                  - /url: /2026/12/06/entertainment/erika-alexander-the-fall-and-rise-of-reggie-dinkins-cec
+              - listitem [ref=e454]:
+                - link "Interactive" [ref=e455] [cursor=pointer]:
+                  - /url: https://edition.cnn.com/interactive/2026/specials/year-in-pictures/
+                - 'link "2026: The year in pictures" [ref=e460] [cursor=pointer]':
+                  - /url: https://edition.cnn.com/interactive/2026/specials/year-in-pictures/
+          - generic [ref=e465]:
+            - iframe [ref=e468]
+            - generic [ref=e469]:
+              - generic [ref=e470]: Advertisement
+              - generic [ref=e471] [cursor=pointer]: Ad Feedback
+        - generic [ref=e476]:
+          - heading "CNN Shorts" [level=2] [ref=e478]
+          - list [ref=e482]:
+            - listitem [ref=e483]:
+              - link [ref=e484] [cursor=pointer]:
+                - /url: /2026/12/06/us/video/tornado-leaves-trail-of-destruction-in-arkansas-digvid-vrtc
+                - generic [ref=e486]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "23221732 - tornado siloam CLN.00_00_07_04.Still001.jpg"
+                    - generic: 0:53
+              - link "Tornado leaves trail of destruction in Arkansas":
+                - /url: /2026/12/06/us/video/tornado-leaves-trail-of-destruction-in-arkansas-digvid-vrtc
+            - listitem [ref=e487]:
+              - link [ref=e488] [cursor=pointer]:
+                - /url: /2026/12/06/world/video/gadi-eisenkot-announces-new-israeli-government-digvid-vrtc
+                - generic [ref=e490]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "eisenkot govt.jpg"
+                    - generic: 0:26
+              - link "Gadi Eisenkot announces new Israeli government":
+                - /url: /2026/12/06/world/video/gadi-eisenkot-announces-new-israeli-government-digvid-vrtc
+            - listitem [ref=e491]:
+              - link [ref=e492] [cursor=pointer]:
+                - /url: /2026/12/06/politics/video/gop-senators-raise-questions-about-lutnicks-role-in-nvidia-scandal-digvid-vrtc
+                - generic [ref=e494]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "gop lutnick sotu.jpg"
+                    - generic: 0:51
+              - link "GOP senators raise questions about Lutnick’s role in Nvidia scandal":
+                - /url: /2026/12/06/politics/video/gop-senators-raise-questions-about-lutnicks-role-in-nvidia-scandal-digvid-vrtc
+            - listitem [ref=e495]:
+              - link [ref=e496] [cursor=pointer]:
+                - /url: /2026/12/05/us/video/hero-of-the-year-2026-jaina-spagis-vrtc
+                - generic [ref=e498]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Screenshot 2026-12-04 at 2.25.26 PM.png"
+                    - generic: 1:01
+              - link "The 2026 CNN Hero of the Year is …":
+                - /url: /2026/12/05/us/video/hero-of-the-year-2026-jaina-spagis-vrtc
+            - listitem [ref=e499]:
+              - link [ref=e500] [cursor=pointer]:
+                - /url: /2026/12/06/us/video/fiona-hippo-celebration-of-life-vrtc-digvid
+                - generic [ref=e502]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "23221365 - fiona memorial cln.00_00_33_27.Still001.jpg"
+                    - generic: 0:43
+              - link "Cincinnati remembers Fiona the hippo":
+                - /url: /2026/12/06/us/video/fiona-hippo-celebration-of-life-vrtc-digvid
+            - listitem [ref=e503]:
+              - link [ref=e504] [cursor=pointer]:
+                - /url: /2026/12/06/politics/video/new-white-house-press-secretary-says-trump-wants-a-fighter-in-the-briefing-room-digvid-vrtc
+                - generic [ref=e506]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "23221546 - NewWHPressSec.00_00_34_11.Still001.jpg"
+                    - generic: 1:27
+              - link "New White House press secretary says Trump wants a ‘fighter’ in the briefing room":
+                - /url: /2026/12/06/politics/video/new-white-house-press-secretary-says-trump-wants-a-fighter-in-the-briefing-room-digvid-vrtc
+            - listitem [ref=e507]:
+              - link [ref=e508] [cursor=pointer]:
+                - /url: /2026/12/06/us/video/media-witness-phil-stewart-nidal-hasan-execution-digvid-vrtc
+                - generic [ref=e510]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "23221217 - Witness Hasan Execution.00_00_05_17.Still001.jpg"
+                    - generic: 2:12
+              - link "Media witness describes Nidal Hasan’s firing squad execution":
+                - /url: /2026/12/06/us/video/media-witness-phil-stewart-nidal-hasan-execution-digvid-vrtc
+            - listitem [ref=e511]:
+              - link [ref=e512] [cursor=pointer]:
+                - /url: /2026/12/06/politics/video/schumer-cnn-retirement-announcement-vrtc
+                - generic [ref=e514]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Schumer Leadership.jpg"
+                    - generic: 2:54
+              - link "Senator speaks to CNN about retirement announcement":
+                - /url: /2026/12/06/politics/video/schumer-cnn-retirement-announcement-vrtc
+            - listitem [ref=e515]:
+              - link [ref=e516] [cursor=pointer]:
+                - /url: /2026/12/06/world/video/estonian-prime-minister-kristen-michal-trump-russia-digvid-vrtc
+                - generic [ref=e518]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "23221228 - CLN GPS Estonia PM.00_00_27_25.Still002.jpg"
+                    - generic: 1:17
+              - link "Estonian PM on whether the Trump administration is united in dealing with Putin":
+                - /url: /2026/12/06/world/video/estonian-prime-minister-kristen-michal-trump-russia-digvid-vrtc
+            - listitem [ref=e519]:
+              - link [ref=e520] [cursor=pointer]:
+                - /url: /2026/12/06/politics/video/trumps-religious-freedom-nominee-called-islam-evil-and-an-enemy
+                - generic [ref=e522]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "CGLKFILETHUMB.png"
+                    - generic: 2:39
+              - link "Trump’s religious freedom nominee called Islam ‘evil’ and an ‘enemy’":
+                - /url: /2026/12/06/politics/video/trumps-religious-freedom-nominee-called-islam-evil-and-an-enemy
+            - listitem [ref=e523]:
+              - link [ref=e524] [cursor=pointer]:
+                - /url: /2026/12/06/politics/video/schumer-says-grandchildren-inspired-effort-to-take-back-senate-digvid-vrtc
+                - generic [ref=e526]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "23220904 - Schumer Family vv.00_00_09_16.Still001.jpg"
+                    - generic: 1:00
+              - link "Schumer says grandchildren inspired effort to take back Senate":
+                - /url: /2026/12/06/politics/video/schumer-says-grandchildren-inspired-effort-to-take-back-senate-digvid-vrtc
+            - listitem [ref=e527]:
+              - link [ref=e528] [cursor=pointer]:
+                - /url: /2026/12/06/politics/video/schumer-why-he-will-leave-senate-in-2028-vrtc
+                - generic [ref=e530]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Schumer Leaving Senate.jpg"
+              - link "Schumer previews his final speech from Senate floor in 2028":
+                - /url: /2026/12/06/politics/video/schumer-why-he-will-leave-senate-in-2028-vrtc
+            - listitem [ref=e531]:
+              - link [ref=e532] [cursor=pointer]:
+                - /url: /2026/12/06/politics/video/schumer-says-mission-to-defeat-trump-delayed-retirement-digvid-vrtc
+                - generic [ref=e534]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "23220824 - Schumer announcement2.00_00_18_12.Still001.jpg"
+                    - generic: 1:36
+              - link "Schumer says mission to defeat Trump delayed retirement":
+                - /url: /2026/12/06/politics/video/schumer-says-mission-to-defeat-trump-delayed-retirement-digvid-vrtc
+            - listitem [ref=e535]:
+              - link [ref=e536] [cursor=pointer]:
+                - /url: /2026/12/06/politics/video/schumer-on-2028-retirement-journey-of-a-lifetime-vrtc
+                - generic [ref=e538]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Schumer Retirement.jpg"
+                    - generic: 0:38
+              - 'link "Schumer on 2028 retirement: ‘A journey of a lifetime’"':
+                - /url: /2026/12/06/politics/video/schumer-on-2028-retirement-journey-of-a-lifetime-vrtc
+            - listitem [ref=e539]:
+              - link [ref=e540] [cursor=pointer]:
+                - /url: /2026/12/06/politics/video/race-for-schumers-successor-is-wide-open-digvid-vrtc
+                - generic [ref=e542]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "23220531 - IP Schumer race vv.00_00_29_17.Still001.jpg"
+                    - generic: 0:56
+              - link "Senate Democrats face long, ‘wide open’ race for Schumer’s successor":
+                - /url: /2026/12/06/politics/video/race-for-schumers-successor-is-wide-open-digvid-vrtc
+            - listitem [ref=e543]:
+              - link [ref=e544] [cursor=pointer]:
+                - /url: /2026/12/06/politics/video/chuck-schumer-to-retire-in-2028
+                - generic [ref=e546]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "schumer-retires-2028-thumb-clean.jpg"
+                    - generic: 1:39
+              - link "Chuck Schumer to retire in 2028":
+                - /url: /2026/12/06/politics/video/chuck-schumer-to-retire-in-2028
+            - listitem [ref=e547]:
+              - link [ref=e548] [cursor=pointer]:
+                - /url: /2026/12/06/politics/video/el-sayed-schumer-decision-to-retire-in-2028-vrtc
+                - generic [ref=e550]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "El Sayed Schumer.jpg"
+                    - generic: 1:32
+              - link "El-Sayed reacts to Schumer decision to retire in 2028":
+                - /url: /2026/12/06/politics/video/el-sayed-schumer-decision-to-retire-in-2028-vrtc
+            - listitem [ref=e551]:
+              - link [ref=e552] [cursor=pointer]:
+                - /url: /2026/12/06/politics/video/schumers-retirement-could-impact-aocs-political-ambitions-digvid-vrtc
+                - generic [ref=e554]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "23220377 - Manu AOC Schumer vv.00_00_28_15.Still001.jpg"
+                    - generic: 1:18
+              - link "How Schumer’s retirement could impact AOC’s calculus on political ambitions":
+                - /url: /2026/12/06/politics/video/schumers-retirement-could-impact-aocs-political-ambitions-digvid-vrtc
+            - listitem [ref=e555]:
+              - link [ref=e556] [cursor=pointer]:
+                - /url: /2026/12/06/entertainment/video/variety-aoa-sylvester-stallone-reacts-rocky-movie-digvid-vrtc
+                - generic [ref=e558]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "stallone vert 1.Still001.jpg"
+                    - generic: 2:27
+              - 'link "‘Beyond surreal’: Sylvester Stallone reacts to young actor who plays him in ‘I Play Rocky’"':
+                - /url: /2026/12/06/entertainment/video/variety-aoa-sylvester-stallone-reacts-rocky-movie-digvid-vrtc
+            - listitem [ref=e559]:
+              - link [ref=e560] [cursor=pointer]:
+                - /url: /2026/12/06/politics/video/gop-senator-says-party-is-unlikely-to-win-back-majority-in-2028-if-it-doesnt-change-its-ways-vrtc
+                - generic [ref=e562]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "JimJusticeClean2.jpg"
+                    - generic: 0:55
+              - link "GOP senator says party is unlikely to win back majority in 2028 if it doesn’t change its ways":
+                - /url: /2026/12/06/politics/video/gop-senator-says-party-is-unlikely-to-win-back-majority-in-2028-if-it-doesnt-change-its-ways-vrtc
+            - listitem [ref=e563]:
+              - link [ref=e564] [cursor=pointer]:
+                - /url: /2026/12/06/world/video/hanukkah-light-shines-auschwitz-commandants-former-home-digvid-vrtc
+                - generic [ref=e566]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "23220184 - Hanukkah Auschwitz.00_00_03_23.Still001.jpg"
+                    - generic: 0:53
+              - link "Hanukkah light shines from Auschwitz commandant’s former home":
+                - /url: /2026/12/06/world/video/hanukkah-light-shines-auschwitz-commandants-former-home-digvid-vrtc
+            - listitem [ref=e567]:
+              - link [ref=e568] [cursor=pointer]:
+                - /url: /2026/12/06/entertainment/video/cut-right-to-it-heres-why-americans-are-super-defensive-about-chain-restaurants
+                - generic [ref=e570]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "food chains thumb 3.jpg"
+                    - generic: 1:40
+              - link "Here’s why Americans are super defensive about chain restaurants":
+                - /url: /2026/12/06/entertainment/video/cut-right-to-it-heres-why-americans-are-super-defensive-about-chain-restaurants
+            - listitem [ref=e571]:
+              - link [ref=e572] [cursor=pointer]:
+                - /url: /2026/12/06/weather/video/oklahoma-texas-tornado-hnk-vrtc-digvid
+                - generic [ref=e574]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "261206_OKTXTornado vrtc clean.jpg"
+                    - generic: 0:31
+              - link "Tornado watches issued across several states":
+                - /url: /2026/12/06/weather/video/oklahoma-texas-tornado-hnk-vrtc-digvid
+            - listitem [ref=e575]:
+              - link [ref=e576] [cursor=pointer]:
+                - /url: /2026/12/06/entertainment/video/snl-alum-return-to-spoof-jensen-huangs-senate-hearing-vrtc
+                - generic [ref=e578]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "SNLHuangClean2.jpg"
+                    - generic: 0:54
+              - link "‘SNL’ alum return to spoof Jensen Huang’s Senate hearing":
+                - /url: /2026/12/06/entertainment/video/snl-alum-return-to-spoof-jensen-huangs-senate-hearing-vrtc
+            - listitem [ref=e579]:
+              - link [ref=e580] [cursor=pointer]:
+                - /url: /2026/12/06/politics/video/jensen-huang-handwritten-notes-testimony-hnk-vrtc-digvid
+                - generic [ref=e582]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "261206_JensenHuangHandwritten vrtc clean.jpg"
+                    - generic: 0:40
+              - 'link "‘Serious mistake’: Photo shows Jensen Huang’s handwritten notes during testimony"':
+                - /url: /2026/12/06/politics/video/jensen-huang-handwritten-notes-testimony-hnk-vrtc-digvid
+        - generic [ref=e586]:
+          - generic [ref=e590]:
+            - heading "US" [level=2] [ref=e592]
+            - list [ref=e595]:
+              - listitem [ref=e596]:
+                - link "Cincinnati remembers Fiona the hippo 0:43" [ref=e597] [cursor=pointer]:
+                  - /url: /2026/12/06/us/video/fiona-hippo-celebration-of-life-vrtc-digvid
+                  - generic [ref=e599]:
+                    - generic [ref=e600]: Cincinnati remembers Fiona the hippo
+                    - generic [ref=e601]: 0:43
+              - listitem [ref=e603]:
+                - link "Media witness describes Nidal Hasan’s firing squad execution 2:12" [ref=e604] [cursor=pointer]:
+                  - /url: /2026/12/06/us/video/media-witness-phil-stewart-nidal-hasan-execution-digvid-vrtc
+                  - generic [ref=e606]:
+                    - generic [ref=e607]: Media witness describes Nidal Hasan’s firing squad execution
+                    - generic [ref=e608]: 2:12
+              - listitem [ref=e610]:
+                - link "ICE officer shoots man at San Antonio shopping center, police say" [ref=e611] [cursor=pointer]:
+                  - /url: /2026/12/04/us/ice-san-antonio-shooting-texas
+              - listitem [ref=e615]:
+                - link "Vance is staking his political future to an increasingly unpopular Big Tech" [ref=e616] [cursor=pointer]:
+                  - /url: /2026/12/06/politics/jd-vance-2028-nvidia-big-tech
+              - listitem [ref=e620]:
+                - link "How this Trump construction project could become the next Reflecting Pool-sized debacle" [ref=e621] [cursor=pointer]:
+                  - /url: /2026/12/05/politics/how-this-trump-construction-project-could-become-next-reflecting-pool
+          - list [ref=e631]:
+            - listitem [ref=e632]:
+              - link [ref=e633] [cursor=pointer]:
+                - /url: /2026/12/05/world/myanmar-tps-holder-ice-fears-latam-intl
+              - link "Her biggest fear was a genocidal army. Now it’s ICE, too" [ref=e636] [cursor=pointer]:
+                - /url: /2026/12/05/world/myanmar-tps-holder-ice-fears-latam-intl
+          - generic [ref=e643]:
+            - iframe [ref=e646]
+            - generic [ref=e647]:
+              - generic [ref=e648]: Advertisement
+              - generic [ref=e649] [cursor=pointer]: Ad Feedback
+        - generic [ref=e653]:
+          - generic [ref=e657]:
+            - heading "Business" [level=2] [ref=e659]
+            - list [ref=e662]:
+              - listitem [ref=e663]:
+                - link [ref=e664] [cursor=pointer]:
+                  - /url: /2026/12/05/business/grocery-prices-food-companies
+                  - generic [ref=e666]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "A supermarket in Houston, Texas, on August 24, 2026."
+                      - generic: Ronaldo Schemidt/AFP/Getty Images
+                - link "Americans are already buying less food, yet grocery bills could go up anyway" [ref=e667] [cursor=pointer]:
+                  - /url: /2026/12/05/business/grocery-prices-food-companies
+              - listitem [ref=e671]:
+                - link "What November’s shockingly weak jobs data means for you" [ref=e672] [cursor=pointer]:
+                  - /url: /2026/12/04/economy/what-novembers-shocking-jobs-report-means-for-you
+              - listitem [ref=e676]:
+                - link "Number of billionaires grows at highest rate for five years amid AI boom, banking giant says" [ref=e677] [cursor=pointer]:
+                  - /url: /2026/12/04/business/billionaires-grow-amid-ai-boom-intl-scli
+          - generic [ref=e684]:
+            - heading "Technology" [level=2] [ref=e686]
+            - list [ref=e689]:
+              - listitem [ref=e690]:
+                - link [ref=e691] [cursor=pointer]:
+                  - /url: /2026/12/04/tech/china-robot-relationship-rules-intl-hnk
+                  - generic [ref=e693]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "A visitor shakes hands with a humanoid robot at the AI Carnival of the World Internet Conference Wuzhen Summit on November 3, 2026 in Wuzhen, Zhejiang Province of China."
+                      - generic: Guo Junfeng/VCG/Getty Images
+                - link "Swipe right on androids? China proposes rulebook on robot romance" [ref=e694] [cursor=pointer]:
+                  - /url: /2026/12/04/tech/china-robot-relationship-rules-intl-hnk
+              - listitem [ref=e698]:
+                - link "Inside the ‘horrible game of telephone’ that set off panic on AI and encryption" [ref=e699] [cursor=pointer]:
+                  - /url: /2026/12/05/business/ai-companies-doomsday-forecasts-blind-spot
+              - listitem [ref=e703]:
+                - link "‘AI Emma’ faces criticism for ‘digital blackface’ 2:17" [ref=e704] [cursor=pointer]:
+                  - /url: /2026/12/05/us/video/cnn-chats-with-ai-emma-vrtc-digvid
+                  - generic [ref=e706]:
+                    - generic [ref=e707]: ‘AI Emma’ faces criticism for ‘digital blackface’
+                    - generic [ref=e708]: 2:17
+          - generic [ref=e713]:
+            - heading "Sports" [level=2] [ref=e715]
+            - list [ref=e718]:
+              - listitem [ref=e719]:
+                - link [ref=e720] [cursor=pointer]:
+                  - /url: /2026/12/06/sport/college-football-playoff-bracket-2026
+                  - generic [ref=e722]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Georgia Bulldogs safety Rasean Dinkins during the first half of the 2026 SEC championship game against the Texas Longhorns at Mercedes Benz Stadium on Saturday."
+                      - generic: Brett Davis/Imagn Images/Reuters
+                - link "The College Football Playoff bracket is set. See who’s playing who – and which teams got a bye" [ref=e723] [cursor=pointer]:
+                  - /url: /2026/12/06/sport/college-football-playoff-bracket-2026
+              - listitem [ref=e727]:
+                - link "Polish bare-knuckle fighter dies after bout, say fight organizers" [ref=e728] [cursor=pointer]:
+                  - /url: /2026/12/05/uk/bare-knuckle-fighter-magdon-dies-intl
+              - listitem [ref=e732]:
+                - link "From farming in Paraguay to becoming the Premier League’s breakout star, meet Diego Gómez" [ref=e733] [cursor=pointer]:
+                  - /url: /2026/12/04/sport/diego-gomez-brighton-paraguay-unicef
+          - generic [ref=e740]:
+            - heading "Crime & Justice" [level=2] [ref=e742]
+            - list [ref=e745]:
+              - listitem [ref=e746]:
+                - link [ref=e747] [cursor=pointer]:
+                  - /url: /2026/12/03/china/hong-kong-crime-abby-choi-murder-trial-intl-hnk
+                  - generic [ref=e749]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "16x9_vid.00_00_00_00.Still001.jpg"
+                      - generic: IG/@xxabbyc
+                - link "She gave her teenage sweetheart’s family a life of luxury. Their greed led to her murder" [ref=e750] [cursor=pointer]:
+                  - /url: /2026/12/03/china/hong-kong-crime-abby-choi-murder-trial-intl-hnk
+              - listitem [ref=e754]:
+                - link "12-year-old among three juveniles charged after Brooklyn chef dies from brutal subway attack" [ref=e755] [cursor=pointer]:
+                  - /url: /2026/12/04/us/new-york-chef-dies-after-subway-attack
+              - listitem [ref=e759]:
+                - link "British man inspired by TV serial killer Dexter jailed for gruesome murder" [ref=e760] [cursor=pointer]:
+                  - /url: /2026/12/04/uk/british-man-inspired-by-tv-serial-killer-dexter-jailed-for-gruesome-murder
+        - generic [ref=e768]:
+          - list [ref=e775]:
+            - listitem [ref=e776]:
+              - link [ref=e777] [cursor=pointer]:
+                - /url: /2026/12/04/style/aqua-splash-pantone-color-of-the-year-soviet-green-cec
+                - generic [ref=e779]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "The blue-green color, seen here on a wall at the Communal Apartment Museum in Kolomna, Russia, was immediately recognizable to many who had grown up in the former Soviet Union."
+              - link "Style Color of what year? Russians say Pantone’s new ‘Aqua Splash’ revives Cold War ‘Soviet Green’ Some say Pantone's Color of the Year for 2027 is a dead ringer for the ubiquitous institutional color of Communist-era apartment blocks and life behind the Iron Curtain" [ref=e780] [cursor=pointer]:
+                - /url: /2026/12/04/style/aqua-splash-pantone-color-of-the-year-soviet-green-cec
+                - generic [ref=e781]:
+                  - generic [ref=e782]:
+                    - generic [ref=e783]: Style
+                    - generic [ref=e784]: Color of what year? Russians say Pantone’s new ‘Aqua Splash’ revives Cold War ‘Soviet Green’
+                  - generic [ref=e785]: Some say Pantone's Color of the Year for 2027 is a dead ringer for the ubiquitous institutional color of Communist-era apartment blocks and life behind the Iron Curtain
+          - list [ref=e792]:
+            - listitem [ref=e793]:
+              - link [ref=e794] [cursor=pointer]:
+                - /url: /style/street-photography-africa-book-spc
+                - generic [ref=e796]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "2R1A7091_202_VSCO.jpg"
+              - link "New photo book shows another side to Africa" [ref=e797] [cursor=pointer]:
+                - /url: /style/street-photography-africa-book-spc
+            - listitem [ref=e801]:
+              - link [ref=e802] [cursor=pointer]:
+                - /url: /2026/12/04/entertainment/amanda-seyfried-you-can-see-everything-holmes
+                - generic [ref=e804]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "GettyImages-2295069818.jpg"
+              - link "Amanda Seyfried opened up about THAT dinner scene in ‘You Can See Everything’" [ref=e805] [cursor=pointer]:
+                - /url: /2026/12/04/entertainment/amanda-seyfried-you-can-see-everything-holmes
+            - listitem [ref=e809]:
+              - link [ref=e810] [cursor=pointer]:
+                - /url: /2026/12/03/style/kelly-augustine-stylist-gabourey-sidibe
+                - generic [ref=e812]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - 'img "NEW YORK, NEW YORK - OCTOBER 08: Gabourey Sidibe is seen outside \"ABC Studio\" on October 08, 2026 in New York City. (Photo by Raymond Hall/GC Images)"'
+              - link "The celebrity stylist fighting Hollywood’s obsession with thin" [ref=e813] [cursor=pointer]:
+                - /url: /2026/12/03/style/kelly-augustine-stylist-gabourey-sidibe
+            - listitem [ref=e817]:
+              - link [ref=e818] [cursor=pointer]:
+                - /url: /2026/12/03/style/video/singer-tyla-a-pop-world-tour-ftrs-vrtc
+                - generic [ref=e820]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "VFT00124 Tyla thumb 10.jpg"
+              - link "Tyla opens up about her first world tour 1:58" [ref=e821] [cursor=pointer]:
+                - /url: /2026/12/03/style/video/singer-tyla-a-pop-world-tour-ftrs-vrtc
+                - generic [ref=e823]:
+                  - generic [ref=e824]: Tyla opens up about her first world tour
+                  - generic [ref=e825]: 1:58
+        - generic [ref=e829]:
+          - list [ref=e836]:
+            - listitem [ref=e837]:
+              - link [ref=e838] [cursor=pointer]:
+                - /url: /travel/greece-romance-dancing-chance-encounters
+                - generic [ref=e840]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Katina and Manuel Gionteris"
+              - link "Travel The guy she met on vacation said he just wanted to be friends. But every night they danced until dawn When Katina Balacos arrived on the Greek island of Lesbos in the summer of 1997 to trace her family roots, she had no idea the trip would lead to her future husband" [ref=e841] [cursor=pointer]:
+                - /url: /travel/greece-romance-dancing-chance-encounters
+                - generic [ref=e842]:
+                  - generic [ref=e843]:
+                    - generic [ref=e844]: Travel
+                    - generic [ref=e845]: The guy she met on vacation said he just wanted to be friends. But every night they danced until dawn
+                  - generic [ref=e846]: When Katina Balacos arrived on the Greek island of Lesbos in the summer of 1997 to trace her family roots, she had no idea the trip would lead to her future husband
+          - list [ref=e853]:
+            - listitem [ref=e854]:
+              - link [ref=e855] [cursor=pointer]:
+                - /url: /2026/12/05/travel/travel-news-everest-ski-north-face
+                - generic [ref=e857]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - 'img "Jim Morrison on the North Face of Everest. (mandatory credit: Jimmy Chin)"'
+              - link "Tragedy took his family twice. Everest helped him recover" [ref=e858] [cursor=pointer]:
+                - /url: /2026/12/05/travel/travel-news-everest-ski-north-face
+            - listitem [ref=e862]:
+              - link [ref=e863] [cursor=pointer]:
+                - /url: /travel/octola-three-arctic-finland-secret-retreat
+                - generic [ref=e865]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Octola 3"
+              - link "The secret retreat built for the ultra-rich in the Arctic wilderness" [ref=e866] [cursor=pointer]:
+                - /url: /travel/octola-three-arctic-finland-secret-retreat
+            - listitem [ref=e870]:
+              - link [ref=e871] [cursor=pointer]:
+                - /url: /travel/europe-night-trains-nox-mobility-boutique-suites
+                - generic [ref=e873]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Nox Mobility aims to link 100 European cities with its premium sleeper trains."
+              - link "The boutique hotels on wheels shaking up Europe’s creaky sleeper train network" [ref=e874] [cursor=pointer]:
+                - /url: /travel/europe-night-trains-nox-mobility-boutique-suites
+            - listitem [ref=e878]:
+              - link [ref=e879] [cursor=pointer]:
+                - /url: /2026/11/28/travel/nepal-flood-recovery-travel-everest-intl-hnk
+                - generic [ref=e881]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Trekker descend a ridge near Pyramid station with Pumori mountain in the background"
+              - link "After the flood, Nepal feared a visitor drought. But the pull of the mountains is stronger than the fear of their fury" [ref=e882] [cursor=pointer]:
+                - /url: /2026/11/28/travel/nepal-flood-recovery-travel-everest-intl-hnk
+        - generic [ref=e888]:
+          - list [ref=e895]:
+            - listitem [ref=e896]:
+              - link [ref=e897] [cursor=pointer]:
+                - /url: /2026/12/04/science/space-mirror-reflect-orbital-earendil-1
+                - generic [ref=e899]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "This artist's illustration shows a space mirror concept beaming light back to Earth."
+              - 'link "Science ‘This is just crazy’: A plan to light up the night with space mirrors is facing fierce pushback When asked, ''What keeps you up at night?'' at a recent congressional hearing, the top federal official tasked with promoting commercial activity in space offered a specific answer" [ref=e900] [cursor=pointer]':
+                - /url: /2026/12/04/science/space-mirror-reflect-orbital-earendil-1
+                - generic [ref=e901]:
+                  - generic [ref=e902]:
+                    - generic [ref=e903]: Science
+                    - generic [ref=e904]: "‘This is just crazy’: A plan to light up the night with space mirrors is facing fierce pushback"
+                  - generic [ref=e905]: When asked, 'What keeps you up at night?' at a recent congressional hearing, the top federal official tasked with promoting commercial activity in space offered a specific answer
+          - list [ref=e912]:
+            - listitem [ref=e913]:
+              - link [ref=e914] [cursor=pointer]:
+                - /url: /2026/12/02/science/esa-gaia-milky-way-map
+                - generic [ref=e916]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Gaia’s view of the sky projected on a rectangular plane (Cartesian projection). A horizontal fuzzy ribbon of light, azure to white-orange, cuts through the middle of the mostly dark image. The ribbon is brightest at the centre and fades towards the left and right ends. Two small white-to-bluish compact clouds are visible in the lower right of the image. Large black wispy clouds float in the foreground partly obscuring the ribbon of light."
+              - link "New map of the Milky Way reveals billions of stars and possible planets in unprecedented detail" [ref=e917] [cursor=pointer]:
+                - /url: /2026/12/02/science/esa-gaia-milky-way-map
+            - listitem [ref=e921]:
+              - link [ref=e922] [cursor=pointer]:
+                - /url: /2026/12/04/science/video/camels-zayed-museum-uae-pkg-ctw-120410aseg3-cnni-world-fast
+                - generic [ref=e924]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "camel.jpg"
+              - link "UAE museum traces history of camels 2:55" [ref=e925] [cursor=pointer]:
+                - /url: /2026/12/04/science/video/camels-zayed-museum-uae-pkg-ctw-120410aseg3-cnni-world-fast
+                - generic [ref=e927]:
+                  - generic [ref=e928]: UAE museum traces history of camels
+                  - generic [ref=e929]: 2:55
+            - listitem [ref=e931]:
+              - link [ref=e932] [cursor=pointer]:
+                - /url: /2026/12/02/climate/record-november-temperature-2-degrees
+                - generic [ref=e934]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Trees are reflected in the lake as a bird takes off in the early morning at Richmond Park in west London on November 13."
+              - link "The planet just exceeded an alarming milestone for the first time, new data shows" [ref=e935] [cursor=pointer]:
+                - /url: /2026/12/02/climate/record-november-temperature-2-degrees
+            - listitem [ref=e939]:
+              - link [ref=e940] [cursor=pointer]:
+                - /url: /2026/12/01/science/zero-gravity-parabolic-flight-nasa-space-race
+                - generic [ref=e942]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Jackie_Zero_G.jpg"
+              - link "US space companies are going abroad to simulate zero gravity. Here’s why" [ref=e943] [cursor=pointer]:
+                - /url: /2026/12/01/science/zero-gravity-parabolic-flight-nasa-space-race
+        - generic [ref=e949]:
+          - list [ref=e956]:
+            - listitem [ref=e957]:
+              - link [ref=e958] [cursor=pointer]:
+                - /url: /2026/12/06/health/drowsy-driving-wellness
+                - generic [ref=e960]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "GettyImages-2302524264.jpg"
+              - link "Health Drowsy driving can kill. What a doctor wants you to know about the dangers Over half of the drivers in the US have driven when drowsy. Here’s how to tell when you’re too tired to drive" [ref=e961] [cursor=pointer]:
+                - /url: /2026/12/06/health/drowsy-driving-wellness
+                - generic [ref=e962]:
+                  - generic [ref=e963]:
+                    - generic [ref=e964]: Health
+                    - generic [ref=e965]: Drowsy driving can kill. What a doctor wants you to know about the dangers
+                  - generic [ref=e966]: Over half of the drivers in the US have driven when drowsy. Here’s how to tell when you’re too tired to drive
+          - list [ref=e973]:
+            - listitem [ref=e974]:
+              - link [ref=e975] [cursor=pointer]:
+                - /url: /2026/12/04/health/empowered-patient-advocacy
+                - generic [ref=e977]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "c-Elizabeth-at-Emory-Sept-18-2026.jpg"
+              - link "I taught people how to be empowered patients. Then I had to become one" [ref=e978] [cursor=pointer]:
+                - /url: /2026/12/04/health/empowered-patient-advocacy
+            - listitem [ref=e982]:
+              - link [ref=e983] [cursor=pointer]:
+                - /url: /2026/12/04/health/reduce-plastic-use-in-bathroom-wellness
+                - generic [ref=e985]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "plasticsbathroom.jpg"
+              - link "How to go plastic-free – starting with your bathroom routine" [ref=e986] [cursor=pointer]:
+                - /url: /2026/12/04/health/reduce-plastic-use-in-bathroom-wellness
+            - listitem [ref=e990]:
+              - link [ref=e991] [cursor=pointer]:
+                - /url: /2026/12/03/health/raw-milk-fad-check-wellness
+                - generic [ref=e993]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Bottles of raw milk are displayed for sale at a store in Temecula, California, on May 8, 2024."
+              - link "RFK Jr. and a number of influencers tout raw milk’s benefits. Do the claims hold up to science?" [ref=e994] [cursor=pointer]:
+                - /url: /2026/12/03/health/raw-milk-fad-check-wellness
+            - listitem [ref=e998]:
+              - link [ref=e999] [cursor=pointer]:
+                - /url: /2026/12/01/health/ai-nonalcoholic-beer-wine-wellness
+                - generic [ref=e1001]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Kevin Verstrepen and Michiel Schreurs"
+              - link "Could using AI make nonalcoholic beer taste better?" [ref=e1002] [cursor=pointer]:
+                - /url: /2026/12/01/health/ai-nonalcoholic-beer-wine-wellness
+        - generic [ref=e1007]:
+          - heading "More from CNN" [level=2] [ref=e1008]
+          - generic [ref=e1013]:
+            - link [ref=e1015] [cursor=pointer]:
+              - /url: https://edition.cnn.com/world/africa/inside-africa
+              - heading "Destination Abu Dhabi" [level=2] [ref=e1016]
+            - list [ref=e1021]:
+              - listitem [ref=e1022]:
+                - link [ref=e1023] [cursor=pointer]:
+                  - /url: /travel/fahid-island-abu-dhabi-wellness-spc
+                  - generic [ref=e1025]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "BM_AlFahidIsland03_CGI14_03A-ail.jpg"
+                - link "$11-billion ‘wellness island’ is being built in Abu Dhabi" [ref=e1026] [cursor=pointer]:
+                  - /url: /travel/fahid-island-abu-dhabi-wellness-spc
+              - listitem [ref=e1030]:
+                - link [ref=e1031] [cursor=pointer]:
+                  - /url: /world/middleeast/mangroves-technology-abu-dhabi-spc
+                  - generic [ref=e1033]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "A picture shows Mangrove trees on the beaches of Al-Dhafra, north of Abu Dhabi on October 10 2023."
+                - link "The high-tech efforts to restore ‘climate hero’ mangroves" [ref=e1034] [cursor=pointer]:
+                  - /url: /world/middleeast/mangroves-technology-abu-dhabi-spc
+              - listitem [ref=e1038]:
+                - link [ref=e1039] [cursor=pointer]:
+                  - /url: /world/middleeast/abu-dhabi-ice-cream-maker-turning-palm-trees-into-soft-serve-spc
+                  - generic [ref=e1041]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Soft serve by Ice Station, Abu Dhabi."
+                - 'link "A date to remember: The Abu Dhabi ice cream maker turning palm trees into soft serve" [ref=e1042] [cursor=pointer]':
+                  - /url: /world/middleeast/abu-dhabi-ice-cream-maker-turning-palm-trees-into-soft-serve-spc
+        - generic [ref=e1052]:
+          - generic [ref=e1056]:
+            - heading "Call To Earth" [level=2] [ref=e1058]
+            - list [ref=e1061]:
+              - listitem [ref=e1062]:
+                - link [ref=e1063] [cursor=pointer]:
+                  - /url: /climate/coral-triangle-reefs-mittermeier-nicklen-c2e-spc
+                  - generic [ref=e1065]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Conservation photographer Cristina Mittermeier captured some of the Coral Triangle's stunning biodiversity on a recent trip to Alor, Indonesia. <strong>Click through to see more images.</strong>"
+                - link "Nature photographers capture images of the world’s most pristine reefs" [ref=e1066] [cursor=pointer]:
+                  - /url: /climate/coral-triangle-reefs-mittermeier-nicklen-c2e-spc
+              - listitem [ref=e1070]:
+                - link "Five ways to save our ocean, according to leading conservationists" [ref=e1071] [cursor=pointer]:
+                  - /url: /climate/ocean-conservation-sylvia-earle-titouan-bernicot-spc-c2e
+              - listitem [ref=e1075]:
+                - link "Breathtaking images from Weather Photographer of the Year 2026 finalists" [ref=e1076] [cursor=pointer]:
+                  - /url: /2026/11/02/weather/weather-photographer-2026-finalists-scli-intl
+              - listitem [ref=e1080]:
+                - link "These rare killer whales are threatened by shipping noise. AI is turning down the din" [ref=e1081] [cursor=pointer]:
+                  - /url: /science/southern-resident-killer-whales-ai-buoy-c2e-spc
+          - generic [ref=e1088]:
+            - heading "Ancient Secrets" [level=2] [ref=e1090]
+            - list [ref=e1093]:
+              - listitem [ref=e1094]:
+                - link [ref=e1095] [cursor=pointer]:
+                  - /url: /2026/07/06/science/golden-man-scythians-heredity-status
+                  - generic [ref=e1097]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Kurgan-16-Shilikty-before-excavation.jpg"
+                - link "Ancient DNA reveals clues about mysterious ‘Golden Man’ and rise of the Scythian elites" [ref=e1098] [cursor=pointer]:
+                  - /url: /2026/07/06/science/golden-man-scythians-heredity-status
+              - listitem [ref=e1102]:
+                - link "Were the oldest cave paintings made by spitting? 1:51" [ref=e1103] [cursor=pointer]:
+                  - /url: /2026/11/26/science/video/ancient-secrets-sulawesi-hand-stencil-spc-digvid
+                  - generic [ref=e1105]:
+                    - generic [ref=e1106]: Were the oldest cave paintings made by spitting?
+                    - generic [ref=e1107]: 1:51
+              - listitem [ref=e1109]:
+                - 'link "Where time leaves footprints: The national park rewriting human history" [ref=e1110] [cursor=pointer]':
+                  - /url: /travel/white-sands-national-park-new-mexico-spc
+              - listitem [ref=e1114]:
+                - 'link "Sky burials, sealed mouths and an ancient stone carving: The Turkish archaeological site filled with Stone Age secrets" [ref=e1115] [cursor=pointer]':
+                  - /url: /science/turkey-archaeology-sayburc-taurus-mountains-spc
+          - generic [ref=e1122]:
+            - heading "Inside Africa" [level=2] [ref=e1124]
+            - list [ref=e1127]:
+              - listitem [ref=e1128]:
+                - link [ref=e1129] [cursor=pointer]:
+                  - /url: /travel/beautiful-african-paradise-islands-fewer-tourists
+                  - generic [ref=e1131]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Palm trees on sandy beach of Andilana on Nosy Be, Madagascar, Indian Ocean, Africa."
+                - link "The beautiful African paradise islands that most tourists don’t know about" [ref=e1132] [cursor=pointer]:
+                  - /url: /travel/beautiful-african-paradise-islands-fewer-tourists
+              - listitem [ref=e1136]:
+                - link "He won an award for his short story. Then he was accused of using AI" [ref=e1137] [cursor=pointer]:
+                  - /url: /2026/11/29/africa/simbarashe-kundizeza-caine-prize-ai-controversy-cec
+              - listitem [ref=e1141]:
+                - link "A journey to school, marked by play and peril" [ref=e1142] [cursor=pointer]:
+                  - /url: /2026/11/25/style/child-school-south-africa-cape-flats-laura-pannack-crossings
+              - listitem [ref=e1146]:
+                - link "How this photographer captured an image so stunning, people thought it was AI" [ref=e1147] [cursor=pointer]:
+                  - /url: /world/africa/south-africa-night-photography-kyle-goetsch-spc
+        - generic [ref=e1158]:
+          - heading "Sign up for our newsletters" [level=2] [ref=e1160]
+          - list [ref=e1164]:
+            - listitem [ref=e1165]:
+              - link [ref=e1166] [cursor=pointer]:
+                - /url: https://www.cnn.com/newsletters/5-things?source=growth_nl-acq_hp-rail__new_v1
+                - generic [ref=e1168]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "newsletter logo 5 things"
+              - link "Five Things AM" [ref=e1169] [cursor=pointer]:
+                - /url: https://www.cnn.com/newsletters/5-things?source=growth_nl-acq_hp-rail__new_v1
+            - listitem [ref=e1172]:
+              - link [ref=e1173] [cursor=pointer]:
+                - /url: https://www.cnn.com/newsletters/breaking-news-alerts-signup?source=growth_nl-acq_hp-rail__new_v1
+                - generic [ref=e1175]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Logo_BreakingNews_1600x900_Bar.jpg"
+              - link "Breaking News" [ref=e1176] [cursor=pointer]:
+                - /url: https://www.cnn.com/newsletters/breaking-news-alerts-signup?source=growth_nl-acq_hp-rail__new_v1
+            - listitem [ref=e1179]:
+              - link [ref=e1180] [cursor=pointer]:
+                - /url: https://www.cnn.com/newsletters/what-matters?source=growth_nl-acq_hp-rail__new_v1
+                - generic [ref=e1182]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "logos-whatmatters-1600x900-horizontal-2025 (1).jpg"
+              - link "What Matters" [ref=e1183] [cursor=pointer]:
+                - /url: https://www.cnn.com/newsletters/what-matters?source=growth_nl-acq_hp-rail__new_v1
+            - listitem [ref=e1186]:
+              - link [ref=e1187] [cursor=pointer]:
+                - /url: https://www.cnn.com/newsletters/weather-alerts?source=growth_nl-acq_hp-rail__new_v1
+                - generic [ref=e1189]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "Logo_CNNWeather_1000x1000.jpg"
+              - link "CNN Weather" [ref=e1190] [cursor=pointer]:
+                - /url: https://www.cnn.com/newsletters/weather-alerts?source=growth_nl-acq_hp-rail__new_v1
+            - listitem [ref=e1193]:
+              - link [ref=e1194] [cursor=pointer]:
+                - /url: https://www.cnn.com/newsletters/big-style-newsletter-landing-page?source=growth_nl-acq_hp-rail__new_v1
+                - generic [ref=e1196]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "bigstyle-logo.jpg"
+              - link "Big Style" [ref=e1197] [cursor=pointer]:
+                - /url: https://www.cnn.com/newsletters/big-style-newsletter-landing-page?source=growth_nl-acq_hp-rail__new_v1
+            - listitem [ref=e1200]:
+              - link [ref=e1201] [cursor=pointer]:
+                - /url: https://www.cnn.com/newsletters/engagement-party-newsletter-landing-page?source=growth_nl-acq_hp-rail__new_v1
+                - generic [ref=e1203]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "1600x900 (1).png"
+              - link "Engagement Party" [ref=e1204] [cursor=pointer]:
+                - /url: https://www.cnn.com/newsletters/engagement-party-newsletter-landing-page?source=growth_nl-acq_hp-rail__new_v1
+        - generic [ref=e1210]:
+          - heading "In case you missed it" [level=2] [ref=e1211]
+          - generic [ref=e1212]:
+            - generic [ref=e1220]:
+              - link [ref=e1221] [cursor=pointer]:
+                - /url: /2026/11/30/travel/video/nomad-abu-dhabi-airport-architecture-art-fair-spc-digvid
+                - generic [ref=e1223]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img "BTO NOMAD Abu Dhabi Thumb 1.jpg"
+                    - generic: CNN
+              - link "1:50 Inside the abandoned airport turned into an art fair" [ref=e1224] [cursor=pointer]:
+                - /url: /2026/11/30/travel/video/nomad-abu-dhabi-airport-architecture-art-fair-spc-digvid
+                - generic [ref=e1225]:
+                  - generic [ref=e1226]: 1:50
+                  - generic [ref=e1230]: Inside the abandoned airport turned into an art fair
+            - list [ref=e1238]:
+              - listitem [ref=e1239]:
+                - link [ref=e1240] [cursor=pointer]:
+                  - /url: /2026/12/01/style/fashion-awards-2026-red-carpet-best-looks
+                  - generic [ref=e1242]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Pamela Anderson attends The Fashion Awards 2026 at the Royal Albert Hall, in London, Britain, November 30, 2026. REUTERS/Hannah McKay"
+                - link "Pamela Anderson brings old-school glamour to a rainy red carpet" [ref=e1243] [cursor=pointer]:
+                  - /url: /2026/12/01/style/fashion-awards-2026-red-carpet-best-looks
+              - listitem [ref=e1247]:
+                - link [ref=e1248] [cursor=pointer]:
+                  - /url: /2026/12/04/sport/nfl-players-association-investigation-jalen-hurts
+                  - generic [ref=e1250]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Jalen Hurts during the game against the Los Angeles Rams at Lincoln Financial Field on October 4, 2026 in Philadelphia."
+                - link "NFL and players’ union launch investigation into Jalen Hurts’ diagnosis" [ref=e1251] [cursor=pointer]:
+                  - /url: /2026/12/04/sport/nfl-players-association-investigation-jalen-hurts
+              - listitem [ref=e1255]:
+                - link [ref=e1256] [cursor=pointer]:
+                  - /url: /2026/12/02/entertainment/ai-slop-feet-conan-instagram-cec
+                  - generic [ref=e1258]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "Still from an AI-generated video depicting Conan O’Brien’s talk show."
+                - link "Instagram is flooded with AI-generated slop of foot-obsessed ‘Conan’" [ref=e1259] [cursor=pointer]:
+                  - /url: /2026/12/02/entertainment/ai-slop-feet-conan-instagram-cec
+              - listitem [ref=e1263]:
+                - link [ref=e1264] [cursor=pointer]:
+                  - /url: /2026/11/30/americas/quebec-king-charles-oath-latam-intl
+                  - generic [ref=e1266]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "People rally in support of Quebec legislature members refusing to swear an oath to King Charles III ahead of an upcoming parliamentary session, outside the Court of Appeal in Montreal, Saturday, Nov. 28, 2026."
+                - link "Quebec court ruling allows lawmakers to skip swearing allegiance to King Charles III" [ref=e1267] [cursor=pointer]:
+                  - /url: /2026/11/30/americas/quebec-king-charles-oath-latam-intl
+              - listitem [ref=e1271]:
+                - link [ref=e1272] [cursor=pointer]:
+                  - /url: /2026/11/16/health/perimenopause-missed-signs-symptoms-wellness
+                  - generic [ref=e1274]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img "20261014-perimenopause-body-language-FINAL.jpg"
+                - 'link "‘A lot of women are angry’: What people don’t know about perimenopause" [ref=e1275] [cursor=pointer]':
+                  - /url: /2026/11/16/health/perimenopause-missed-signs-symptoms-wellness
+    - contentinfo [ref=e1280]:
+      - generic [ref=e1281]:
+        - search [ref=e1283]:
+          - textbox "Search" [ref=e1284]:
+            - /placeholder: Search CNN...
+          - button "Submit" [ref=e1285]
+        - navigation [ref=e1287]:
+          - list [ref=e1288]:
+            - listitem [ref=e1289]:
+              - link "World" [ref=e1290] [cursor=pointer]:
+                - /url: https://edition.cnn.com/world
+              - list [ref=e1291]:
+                - listitem [ref=e1292]:
+                  - link "World Africa" [ref=e1293] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/world/africa
+                    - text: Africa
+                - listitem [ref=e1294]:
+                  - link "World Americas" [ref=e1295] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/world/americas
+                    - text: Americas
+                - listitem [ref=e1296]:
+                  - link "World Asia" [ref=e1297] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/world/asia
+                    - text: Asia
+                - listitem [ref=e1298]:
+                  - link "World Australia" [ref=e1299] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/world/australia
+                    - text: Australia
+                - listitem [ref=e1300]:
+                  - link "World China" [ref=e1301] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/world/china
+                    - text: China
+                - listitem [ref=e1302]:
+                  - link "World Europe" [ref=e1303] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/world/europe
+                    - text: Europe
+                - listitem [ref=e1304]:
+                  - link "World India" [ref=e1305] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/world/india
+                    - text: India
+                - listitem [ref=e1306]:
+                  - link "World Middle East" [ref=e1307] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/world/middle-east
+                    - text: Middle East
+                - listitem [ref=e1308]:
+                  - link "World United Kingdom" [ref=e1309] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/world/united-kingdom
+                    - text: United Kingdom
+            - listitem [ref=e1310]:
+              - link "US Politics" [ref=e1311] [cursor=pointer]:
+                - /url: https://edition.cnn.com/politics
+              - list [ref=e1312]:
+                - listitem [ref=e1313]:
+                  - link "US Politics Trump" [ref=e1314] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/politics/president-donald-trump-47
+                    - text: Trump
+                - listitem [ref=e1315]:
+                  - link "US Politics Facts First" [ref=e1316] [cursor=pointer]:
+                    - /url: https://www.cnn.com/politics/fact-check
+                    - text: Facts First
+                - listitem [ref=e1317]:
+                  - link "US Politics CNN Polls" [ref=e1318] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/polling
+                    - text: CNN Polls
+                - listitem [ref=e1319]:
+                  - link "US Politics Elections 2026" [ref=e1320] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/election/2026
+                    - text: Elections 2026
+                - listitem [ref=e1321]:
+                  - link "US Politics Redistricting Tracker" [ref=e1322] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/politics/state-redistricting-maps-vis/index.html
+                    - text: Redistricting Tracker
+                - listitem [ref=e1323]:
+                  - link "US Politics Epstein Files" [ref=e1324] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/politics/epstein-files
+                    - text: Epstein Files
+            - listitem [ref=e1325]:
+              - link "Business" [ref=e1326] [cursor=pointer]:
+                - /url: https://edition.cnn.com/business
+              - list [ref=e1327]:
+                - listitem [ref=e1328]:
+                  - link "Business Tech" [ref=e1329] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/business/tech
+                    - text: Tech
+                - listitem [ref=e1330]:
+                  - link "Business Media" [ref=e1331] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/business/media
+                    - text: Media
+                - listitem [ref=e1332]:
+                  - link "Business Calculators" [ref=e1333] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/business/financial-calculators
+                    - text: Calculators
+                - listitem [ref=e1334]:
+                  - link "Business Videos" [ref=e1335] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/business/videos
+                    - text: Videos
+            - listitem [ref=e1336]:
+              - link "Markets" [ref=e1337] [cursor=pointer]:
+                - /url: https://edition.cnn.com/markets
+              - list [ref=e1338]:
+                - listitem [ref=e1339]:
+                  - link "Markets Pre-markets" [ref=e1340] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/markets/premarkets
+                    - text: Pre-markets
+                - listitem [ref=e1341]:
+                  - link "Markets After-Hours" [ref=e1342] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/markets/after-hours
+                    - text: After-Hours
+                - listitem [ref=e1343]:
+                  - link "Markets Fear & Greed" [ref=e1344] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/markets/fear-and-greed
+                    - text: Fear & Greed
+                - listitem [ref=e1345]:
+                  - link "Markets Investing" [ref=e1346] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/business/investing
+                    - text: Investing
+            - listitem [ref=e1347]:
+              - link "Health" [ref=e1348] [cursor=pointer]:
+                - /url: https://edition.cnn.com/health
+              - list [ref=e1349]:
+                - listitem [ref=e1350]:
+                  - link "Health Life, But Better" [ref=e1351] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/interactive/life-but-better/
+                    - text: Life, But Better
+                - listitem [ref=e1352]:
+                  - link "Health Fitness" [ref=e1353] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/health/life-but-better/fitness
+                    - text: Fitness
+                - listitem [ref=e1354]:
+                  - link "Health Food" [ref=e1355] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/health/life-but-better/food
+                    - text: Food
+                - listitem [ref=e1356]:
+                  - link "Health Sleep" [ref=e1357] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/health/life-but-better/sleep
+                    - text: Sleep
+                - listitem [ref=e1358]:
+                  - link "Health Mindfulness" [ref=e1359] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/health/life-but-better/mindfulness
+                    - text: Mindfulness
+                - listitem [ref=e1360]:
+                  - link "Health Relationships" [ref=e1361] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/health/life-but-better/relationships
+                    - text: Relationships
+            - listitem [ref=e1362]:
+              - link "Entertainment" [ref=e1363] [cursor=pointer]:
+                - /url: https://edition.cnn.com/entertainment
+              - list [ref=e1364]:
+                - listitem [ref=e1365]:
+                  - link "Entertainment Movies" [ref=e1366] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/entertainment/movies
+                    - text: Movies
+                - listitem [ref=e1367]:
+                  - link "Entertainment Television" [ref=e1368] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/entertainment/tv-shows
+                    - text: Television
+                - listitem [ref=e1369]:
+                  - link "Entertainment Celebrity" [ref=e1370] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/entertainment/celebrities
+                    - text: Celebrity
+            - listitem [ref=e1371]:
+              - link "Tech" [ref=e1372] [cursor=pointer]:
+                - /url: https://edition.cnn.com/business/tech
+              - list [ref=e1373]:
+                - listitem [ref=e1374]:
+                  - link "Tech Innovate" [ref=e1375] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/business/tech/innovate
+                    - text: Innovate
+            - listitem [ref=e1376]:
+              - link "Style" [ref=e1377] [cursor=pointer]:
+                - /url: https://edition.cnn.com/style
+              - list [ref=e1378]:
+                - listitem [ref=e1379]:
+                  - link "Style Arts" [ref=e1380] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/style/arts
+                    - text: Arts
+                - listitem [ref=e1381]:
+                  - link "Style Design" [ref=e1382] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/style/design
+                    - text: Design
+                - listitem [ref=e1383]:
+                  - link "Style Fashion" [ref=e1384] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/style/fashion
+                    - text: Fashion
+                - listitem [ref=e1385]:
+                  - link "Style Architecture" [ref=e1386] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/style/architecture
+                    - text: Architecture
+                - listitem [ref=e1387]:
+                  - link "Style Luxury" [ref=e1388] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/style/luxury
+                    - text: Luxury
+                - listitem [ref=e1389]:
+                  - link "Style Beauty" [ref=e1390] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/style/beauty
+                    - text: Beauty
+                - listitem [ref=e1391]:
+                  - link "Style Video" [ref=e1392] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/style/videos
+                    - text: Video
+            - listitem [ref=e1393]:
+              - link "Travel" [ref=e1394] [cursor=pointer]:
+                - /url: https://edition.cnn.com/travel
+              - list [ref=e1395]:
+                - listitem [ref=e1396]:
+                  - link "Travel Destinations" [ref=e1397] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/travel/destinations
+                    - text: Destinations
+                - listitem [ref=e1398]:
+                  - link "Travel Food & Drink" [ref=e1399] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/travel/food-and-drink
+                    - text: Food & Drink
+                - listitem [ref=e1400]:
+                  - link "Travel Stay" [ref=e1401] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/travel/stay
+                    - text: Stay
+                - listitem [ref=e1402]:
+                  - link "Travel News" [ref=e1403] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/travel/news
+                    - text: News
+                - listitem [ref=e1404]:
+                  - link "Travel Videos" [ref=e1405] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/travel/videos
+                    - text: Videos
+            - listitem [ref=e1406]:
+              - link "Sports" [ref=e1407] [cursor=pointer]:
+                - /url: https://edition.cnn.com/sport
+              - list [ref=e1408]:
+                - listitem [ref=e1409]:
+                  - link "Sports Football" [ref=e1410] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/sport/soccer
+                    - text: Football
+                - listitem [ref=e1411]:
+                  - link "Sports Tennis" [ref=e1412] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/sport/tennis
+                    - text: Tennis
+                - listitem [ref=e1413]:
+                  - link "Sports Golf" [ref=e1414] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/sport/golf
+                    - text: Golf
+                - listitem [ref=e1415]:
+                  - link "Sports Motorsport" [ref=e1416] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/sport/motorsport
+                    - text: Motorsport
+                - listitem [ref=e1417]:
+                  - link "Sports US Sports" [ref=e1418] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/sport/us-sports
+                    - text: US Sports
+                - listitem [ref=e1419]:
+                  - link "Sports Olympics" [ref=e1420] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/sport/milan-cortina-winter-olympics-2026
+                    - text: Olympics
+            - listitem [ref=e1421]:
+              - link "Science" [ref=e1422] [cursor=pointer]:
+                - /url: https://edition.cnn.com/science
+              - list [ref=e1423]:
+                - listitem [ref=e1424]:
+                  - link "Science Space" [ref=e1425] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/science/space
+                    - text: Space
+                - listitem [ref=e1426]:
+                  - link "Science Life" [ref=e1427] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/science/life
+                    - text: Life
+                - listitem [ref=e1428]:
+                  - link "Science Unearthed" [ref=e1429] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/science/unearthed
+                    - text: Unearthed
+            - listitem [ref=e1430]:
+              - link "Climate" [ref=e1431] [cursor=pointer]:
+                - /url: https://edition.cnn.com/climate
+              - list [ref=e1432]:
+                - listitem [ref=e1433]:
+                  - link "Climate Solutions" [ref=e1434] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/climate/solutions
+                    - text: Solutions
+                - listitem [ref=e1435]:
+                  - link "Climate Weather" [ref=e1436] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/weather
+                    - text: Weather
+            - listitem [ref=e1437]:
+              - link "Weather" [ref=e1438] [cursor=pointer]:
+                - /url: https://edition.cnn.com/weather
+              - list [ref=e1439]:
+                - listitem [ref=e1440]:
+                  - link "Weather Video" [ref=e1441] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/weather/video
+                    - text: Video
+                - listitem [ref=e1442]:
+                  - link "Weather Climate" [ref=e1443] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/climate
+                    - text: Climate
+            - listitem [ref=e1444]:
+              - link "Ukraine-Russia War" [ref=e1445] [cursor=pointer]:
+                - /url: https://edition.cnn.com/world/europe/ukraine
+              - list
+            - listitem [ref=e1446]:
+              - link "Israel-Hamas War" [ref=e1447] [cursor=pointer]:
+                - /url: https://edition.cnn.com/world/middleeast/israel
+              - list
+            - listitem [ref=e1448]:
+              - link "Features" [ref=e1449] [cursor=pointer]:
+                - /url: https://edition.cnn.com/
+              - list [ref=e1450]:
+                - listitem [ref=e1451]:
+                  - link "Features As Equals" [ref=e1452] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/interactive/asequals
+                    - text: As Equals
+                - listitem [ref=e1453]:
+                  - link "Features Call to Earth" [ref=e1454] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/interactive/call-to-earth
+                    - text: Call to Earth
+                - listitem [ref=e1455]:
+                  - link "Features Freedom Project" [ref=e1456] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/world/freedom-project
+                    - text: Freedom Project
+                - listitem [ref=e1457]:
+                  - link "Features Impact Your World" [ref=e1458] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/world/impact-your-world
+                    - text: Impact Your World
+                - listitem [ref=e1459]:
+                  - link "Features Inside Africa" [ref=e1460] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/world/africa/inside-africa
+                    - text: Inside Africa
+                - listitem [ref=e1461]:
+                  - link "Features CNN Heroes" [ref=e1462] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/world/heroes
+                    - text: CNN Heroes
+            - listitem [ref=e1463]:
+              - link "Watch" [ref=e1464] [cursor=pointer]:
+                - /url: https://edition.cnn.com/watch
+              - list [ref=e1465]:
+                - listitem [ref=e1466]:
+                  - link "Watch Featured" [ref=e1467] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/watch
+                    - text: Featured
+                - listitem [ref=e1468]:
+                  - link "Watch CNN Headlines" [ref=e1469] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/videos/fast/cnni-fast
+                    - text: CNN Headlines
+                - listitem [ref=e1470]:
+                  - link "Watch CNN 10" [ref=e1471] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/cnn10
+                    - text: CNN 10
+                - listitem [ref=e1472]:
+                  - link "Watch CNN TV Schedule" [ref=e1473] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/tv/schedule/cnn
+                    - text: CNN TV Schedule
+            - listitem [ref=e1474]:
+              - link "Listen" [ref=e1475] [cursor=pointer]:
+                - /url: https://edition.cnn.com/audio
+              - list [ref=e1476]:
+                - listitem [ref=e1477]:
+                  - link "Listen All There Is with Anderson Cooper" [ref=e1478] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/audio/podcasts/all-there-is-with-anderson-cooper
+                    - text: All There Is with Anderson Cooper
+                - listitem [ref=e1479]:
+                  - link "Listen Chasing Life with Dr. Sanjay Gupta" [ref=e1480] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/audio/podcasts/chasing-life
+                    - text: Chasing Life with Dr. Sanjay Gupta
+                - listitem [ref=e1481]:
+                  - link "Listen The Assignment with Audie Cornish" [ref=e1482] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/audio/podcasts/the-assignment
+                    - text: The Assignment with Audie Cornish
+                - listitem [ref=e1483]:
+                  - link "Listen Terms of Service with Clare Duffy" [ref=e1484] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/audio/podcasts/terms-of-service-with-clare-duffy
+                    - text: Terms of Service with Clare Duffy
+                - listitem [ref=e1485]:
+                  - link "Listen CNN 5 Things" [ref=e1486] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/audio/podcasts/5-things
+                    - text: CNN 5 Things
+                - listitem [ref=e1487]:
+                  - link "Listen All CNN Podcasts" [ref=e1488] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/audio
+                    - text: All CNN Podcasts
+            - listitem [ref=e1489]:
+              - link "Games" [ref=e1490] [cursor=pointer]:
+                - /url: https://edition.cnn.com/games
+              - list [ref=e1491]:
+                - listitem [ref=e1492]:
+                  - link "Games Daily Crossword" [ref=e1493] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/games/play/cnn-crossword
+                    - text: Daily Crossword
+                - listitem [ref=e1494]:
+                  - link "Games Jumble Crossword" [ref=e1495] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/games/play/jumble-crossword-daily
+                    - text: Jumble Crossword
+                - listitem [ref=e1496]:
+                  - link "Games Photo Shuffle" [ref=e1497] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/games/play/photo-shuffle
+                    - text: Photo Shuffle
+                - listitem [ref=e1498]:
+                  - link "Games Sudoblock" [ref=e1499] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/games/play/sudoblock
+                    - text: Sudoblock
+                - listitem [ref=e1500]:
+                  - link "Games Sudoku" [ref=e1501] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/games/play/daily-sudoku
+                    - text: Sudoku
+                - listitem [ref=e1502]:
+                  - link "Games 5 Things Quiz" [ref=e1503] [cursor=pointer]:
+                    - /url: https://cnn.it/5thingsquiz
+                    - text: 5 Things Quiz
+            - listitem [ref=e1504]:
+              - link "About CNN" [ref=e1505] [cursor=pointer]:
+                - /url: https://edition.cnn.com/about
+              - list [ref=e1506]:
+                - listitem [ref=e1507]:
+                  - link "About CNN Photos" [ref=e1508] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/world/photos
+                    - text: Photos
+                - listitem [ref=e1509]:
+                  - link "About CNN Investigations" [ref=e1510] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/us/cnn-investigates
+                    - text: Investigations
+                - listitem [ref=e1511]:
+                  - link "About CNN CNN Profiles" [ref=e1512] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/profiles
+                    - text: CNN Profiles
+                - listitem [ref=e1513]:
+                  - link "About CNN CNN Leadership" [ref=e1514] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/profiles/cnn-leadership
+                    - text: CNN Leadership
+                - listitem [ref=e1515]:
+                  - link "About CNN CNN Newsletters" [ref=e1516] [cursor=pointer]:
+                    - /url: https://edition.cnn.com/newsletters
+                    - text: CNN Newsletters
+                - listitem [ref=e1517]:
+                  - link "About CNN Advertise With Us" [ref=e1518] [cursor=pointer]:
+                    - /url: https://advertising.wbd.com
+                    - text: Advertise With Us
+                - listitem [ref=e1519]:
+                  - link "About CNN Work for CNN" [ref=e1520] [cursor=pointer]:
+                    - /url: https://careers.wbd.com/cnnjobs
+                    - text: Work for CNN
+        - separator [ref=e1521]
+        - generic [ref=e1522]:
+          - link "CNN logo" [ref=e1525] [cursor=pointer]:
+            - /url: https://edition.cnn.com
+          - generic [ref=e1533]:
+            - link "Video" [ref=e1534] [cursor=pointer]:
+              - /url: https://edition.cnn.com/watch
+              - text: Watch
+            - link "Audio" [ref=e1535] [cursor=pointer]:
+              - /url: https://edition.cnn.com/audio
+              - text: Listen
+            - link "Live TV" [ref=e1536] [cursor=pointer]:
+              - /url: https://edition.cnn.com/live-tv
+            - separator [ref=e1537]
+            - navigation "User Account Nav" [ref=e1539]:
+              - link "User Account Log In Button" [ref=e1541] [cursor=pointer]: Sign in
+            - generic [ref=e1542]:
+              - generic [ref=e1543]:
+                - generic [ref=e1544]: Follow CNN
+                - list [ref=e1545]:
+                  - listitem [ref=e1546]:
+                    - link "Visit us on Facebook" [ref=e1547] [cursor=pointer]:
+                      - /url: https://facebook.com/CNN
+                  - listitem [ref=e1550]:
+                    - link "Visit us on X" [ref=e1551] [cursor=pointer]:
+                      - /url: https://twitter.com/CNN
+                  - listitem [ref=e1554]:
+                    - link "Visit us on Instagram" [ref=e1555] [cursor=pointer]:
+                      - /url: https://instagram.com/CNN
+                  - listitem [ref=e1558]:
+                    - link [ref=e1559] [cursor=pointer]:
+                      - /url: https://www.tiktok.com/@cnn?lang=en
+                      - img "TikTok" [ref=e1560]
+                  - listitem [ref=e1562]:
+                    - link [ref=e1563] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/cnn
+                      - img "LinkedIn" [ref=e1564]
+                  - listitem [ref=e1566]:
+                    - link "Visit us on Threads" [ref=e1567] [cursor=pointer]:
+                      - /url: https://www.threads.com/@cnn
+              - separator [ref=e1571]
+              - generic [ref=e1572]:
+                - generic [ref=e1573]: Download the CNN app
+                - generic [ref=e1574]:
+                  - link "Download on Apple App Store" [ref=e1575] [cursor=pointer]:
+                    - /url: https://cnn.onelink.me/PVpf/q9j1odhf
+                  - link "Get it on Google Play" [ref=e1611] [cursor=pointer]:
+                    - /url: https://cnn.onelink.me/PVpf/43qg6lsp
+        - separator [ref=e1627]
+        - navigation [ref=e1628]:
+          - link "Terms of Use" [ref=e1629] [cursor=pointer]:
+            - /url: https://edition.cnn.com/terms
+          - link "Privacy Policy" [ref=e1630] [cursor=pointer]:
+            - /url: https://edition.cnn.com/privacy
+          - link "Manage Cookies" [ref=e1631] [cursor=pointer]:
+            - /url: "#"
+          - link "Ad Choices" [ref=e1632] [cursor=pointer]:
+            - /url: https://edition.cnn.com/ad-choices
+          - link "Advertise With Us" [ref=e1633] [cursor=pointer]:
+            - /url: https://advertising.wbd.com
+          - link "Accessibility & CC" [ref=e1634] [cursor=pointer]:
+            - /url: https://edition.cnn.com/accessibility
+          - link "About" [ref=e1635] [cursor=pointer]:
+            - /url: https://edition.cnn.com/about
+          - link "Newsletters" [ref=e1636] [cursor=pointer]:
+            - /url: https://edition.cnn.com/newsletters
+          - link "Transcripts" [ref=e1637] [cursor=pointer]:
+            - /url: https://edition.cnn.com/transcripts
+          - link "Sitemap" [ref=e1638] [cursor=pointer]:
+            - /url: https://edition.cnn.com/sitemap
+        - paragraph [ref=e1639]: © 2026 Cable News Network. All Rights Reserved. CNN Sans ™ & © 2016 Cable News Network.
+  - iframe

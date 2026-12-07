@@ -1,0 +1,219 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - heading "HookHub" [level=1] [ref=e4]
+      - paragraph [ref=e5]: Discover open-source hooks for Claude Code
+      - paragraph [ref=e6]: 18 hooks
+    - main [ref=e7]:
+      - list [ref=e8]:
+        - listitem [ref=e9]:
+          - article [ref=e10]:
+            - heading "Block Dangerous Commands" [level=2] [ref=e11]
+            - generic [ref=e12]:
+              - generic [ref=e13]: Security
+              - code [ref=e14]: PreToolUse
+            - paragraph [ref=e15]: Blocks dangerous shell commands such as rm -rf ~, fork bombs, curl | sh and force pushes to main before they run.
+            - generic [ref=e16]:
+              - generic [ref=e17]: by karanb192
+              - link "View Block Dangerous Commands on GitHub (opens in a new tab)" [ref=e18] [cursor=pointer]:
+                - /url: https://github.com/karanb192/claude-code-hooks/tree/main/plugins/block-dangerous-commands
+                - text: View on GitHub ↗
+        - listitem [ref=e19]:
+          - article [ref=e20]:
+            - heading "Protect Secrets" [level=2] [ref=e21]
+            - generic [ref=e22]:
+              - generic [ref=e23]: Security
+              - code [ref=e24]: PreToolUse
+            - paragraph [ref=e25]: Prevents Claude from reading, modifying or exfiltrating sensitive files like .env, SSH keys and cloud credentials.
+            - generic [ref=e26]:
+              - generic [ref=e27]: by karanb192
+              - link "View Protect Secrets on GitHub (opens in a new tab)" [ref=e28] [cursor=pointer]:
+                - /url: https://github.com/karanb192/claude-code-hooks/tree/main/plugins/protect-secrets
+                - text: View on GitHub ↗
+        - listitem [ref=e29]:
+          - article [ref=e30]:
+            - heading "Lasso Claude Hooks" [level=2] [ref=e31]
+            - generic [ref=e32]:
+              - generic [ref=e33]: Security
+              - code [ref=e34]: PostToolUse
+            - paragraph [ref=e35]: Scans tool outputs for 50+ prompt injection patterns, including instruction overrides, jailbreaks and encoded payloads, and warns Claude.
+            - generic [ref=e36]:
+              - generic [ref=e37]: by lasso-security
+              - link "View Lasso Claude Hooks on GitHub (opens in a new tab)" [ref=e38] [cursor=pointer]:
+                - /url: https://github.com/lasso-security/claude-hooks
+                - text: View on GitHub ↗
+        - listitem [ref=e39]:
+          - article [ref=e40]:
+            - heading "Claude Code Safety Net" [level=2] [ref=e41]
+            - generic [ref=e42]:
+              - generic [ref=e43]: Security
+              - code [ref=e44]: PreToolUse
+            - paragraph [ref=e45]: A safety net that catches destructive git and filesystem commands before they execute.
+            - generic [ref=e46]:
+              - generic [ref=e47]: by kenryu42
+              - link "View Claude Code Safety Net on GitHub (opens in a new tab)" [ref=e48] [cursor=pointer]:
+                - /url: https://github.com/kenryu42/claude-code-safety-net
+                - text: View on GitHub ↗
+        - listitem [ref=e49]:
+          - article [ref=e50]:
+            - heading "Format Code" [level=2] [ref=e51]
+            - generic [ref=e52]:
+              - generic [ref=e53]: Formatting & Linting
+              - code [ref=e54]: PostToolUse
+            - paragraph [ref=e55]: Auto-formats Python with ruff and JS/TS/HTML/JSON/Markdown/YAML with Prettier after every Write or Edit.
+            - generic [ref=e56]:
+              - generic [ref=e57]: by karanb192
+              - link "View Format Code on GitHub (opens in a new tab)" [ref=e58] [cursor=pointer]:
+                - /url: https://github.com/karanb192/claude-code-hooks/tree/main/plugins/format-code
+                - text: View on GitHub ↗
+        - listitem [ref=e59]:
+          - article [ref=e60]:
+            - heading "Clean Code Hooks" [level=2] [ref=e61]
+            - generic [ref=e62]:
+              - generic [ref=e63]: Formatting & Linting
+              - code [ref=e64]: PostToolUse
+            - paragraph [ref=e65]: Hooks that enforce clean code practices with automatic formatting, linting and code quality gates.
+            - generic [ref=e66]:
+              - generic [ref=e67]: by decider
+              - link "View Clean Code Hooks on GitHub (opens in a new tab)" [ref=e68] [cursor=pointer]:
+                - /url: https://github.com/decider/claude-hooks
+                - text: View on GitHub ↗
+        - listitem [ref=e69]:
+          - article [ref=e70]:
+            - heading "TDD Guard" [level=2] [ref=e71]
+            - generic [ref=e72]:
+              - generic [ref=e73]: Testing
+              - code [ref=e74]: PreToolUse
+            - paragraph [ref=e75]: Monitors file operations in real time and blocks changes that violate test-driven development principles.
+            - generic [ref=e76]:
+              - generic [ref=e77]: by nizos
+              - link "View TDD Guard on GitHub (opens in a new tab)" [ref=e78] [cursor=pointer]:
+                - /url: https://github.com/nizos/tdd-guard
+                - text: View on GitHub ↗
+        - listitem [ref=e79]:
+          - article [ref=e80]:
+            - heading "Protect Tests" [level=2] [ref=e81]
+            - generic [ref=e82]:
+              - generic [ref=e83]: Testing
+              - code [ref=e84]: PreToolUse
+            - paragraph [ref=e85]: Stops "fake green" runs by blocking Claude from deleting, renaming away or skip-disabling tests instead of fixing code.
+            - generic [ref=e86]:
+              - generic [ref=e87]: by karanb192
+              - link "View Protect Tests on GitHub (opens in a new tab)" [ref=e88] [cursor=pointer]:
+                - /url: https://github.com/karanb192/claude-code-hooks/tree/main/plugins/protect-tests
+                - text: View on GitHub ↗
+        - listitem [ref=e89]:
+          - article [ref=e90]:
+            - heading "Git Safety" [level=2] [ref=e91]
+            - generic [ref=e92]:
+              - generic [ref=e93]: Git & Workflow
+              - code [ref=e94]: PreToolUse
+            - paragraph [ref=e95]: "Branch-aware git guardrails: blocks pushes to main, protected-branch deletion and destructive gh CLI actions."
+            - generic [ref=e96]:
+              - generic [ref=e97]: by karanb192
+              - link "View Git Safety on GitHub (opens in a new tab)" [ref=e98] [cursor=pointer]:
+                - /url: https://github.com/karanb192/claude-code-hooks/tree/main/plugins/git-safety
+                - text: View on GitHub ↗
+        - listitem [ref=e99]:
+          - article [ref=e100]:
+            - heading "Auto Stage" [level=2] [ref=e101]
+            - generic [ref=e102]:
+              - generic [ref=e103]: Git & Workflow
+              - code [ref=e104]: PostToolUse
+            - paragraph [ref=e105]: Automatically git-stages files after Claude modifies them, so git status shows exactly what Claude touched.
+            - generic [ref=e106]:
+              - generic [ref=e107]: by karanb192
+              - link "View Auto Stage on GitHub (opens in a new tab)" [ref=e108] [cursor=pointer]:
+                - /url: https://github.com/karanb192/claude-code-hooks/tree/main/plugins/auto-stage
+                - text: View on GitHub ↗
+        - listitem [ref=e109]:
+          - article [ref=e110]:
+            - heading "Claude Code Guardrails" [level=2] [ref=e111]
+            - generic [ref=e112]:
+              - generic [ref=e113]: Git & Workflow
+              - code [ref=e114]: PreToolUse
+            - paragraph [ref=e115]: Prevents accidental code loss with branch protection, automatic checkpointing and safe commit squashing.
+            - generic [ref=e116]:
+              - generic [ref=e117]: by wangbooth
+              - link "View Claude Code Guardrails on GitHub (opens in a new tab)" [ref=e118] [cursor=pointer]:
+                - /url: https://github.com/wangbooth/Claude-Code-Guardrails
+                - text: View on GitHub ↗
+        - listitem [ref=e119]:
+          - article [ref=e120]:
+            - heading "Claude Code Toast" [level=2] [ref=e121]
+            - generic [ref=e122]:
+              - generic [ref=e123]: Notifications
+              - code [ref=e124]: Notification
+            - paragraph [ref=e125]: Shows a macOS toast notification when Claude Code is waiting for your response.
+            - generic [ref=e126]:
+              - generic [ref=e127]: by eyalzh
+              - link "View Claude Code Toast on GitHub (opens in a new tab)" [ref=e128] [cursor=pointer]:
+                - /url: https://github.com/eyalzh/claude-code-toast
+                - text: View on GitHub ↗
+        - listitem [ref=e129]:
+          - article [ref=e130]:
+            - heading "Notify Permission" [level=2] [ref=e131]
+            - generic [ref=e132]:
+              - generic [ref=e133]: Notifications
+              - code [ref=e134]: Notification
+            - paragraph [ref=e135]: Sends a Slack alert with project and session details when Claude needs your input or approval.
+            - generic [ref=e136]:
+              - generic [ref=e137]: by karanb192
+              - link "View Notify Permission on GitHub (opens in a new tab)" [ref=e138] [cursor=pointer]:
+                - /url: https://github.com/karanb192/claude-code-hooks/tree/main/plugins/notify-permission
+                - text: View on GitHub ↗
+        - listitem [ref=e139]:
+          - article [ref=e140]:
+            - heading "Multi-Agent Observability" [level=2] [ref=e141]
+            - generic [ref=e142]: Logging & Observability
+            - paragraph [ref=e144]: A real-time dashboard that captures hook events across concurrent agents, tracing every tool call and lifecycle event.
+            - generic [ref=e145]:
+              - generic [ref=e146]: by disler
+              - link "View Multi-Agent Observability on GitHub (opens in a new tab)" [ref=e147] [cursor=pointer]:
+                - /url: https://github.com/disler/claude-code-hooks-multi-agent-observability
+                - text: View on GitHub ↗
+        - listitem [ref=e148]:
+          - article [ref=e149]:
+            - heading "Session Logger" [level=2] [ref=e150]
+            - generic [ref=e151]:
+              - generic [ref=e152]: Logging & Observability
+              - code [ref=e153]: PostToolUse
+            - paragraph [ref=e154]: "Writes a durable Markdown log of every session: working directory, git repo, files touched and bash commands."
+            - generic [ref=e155]:
+              - generic [ref=e156]: by karanb192
+              - link "View Session Logger on GitHub (opens in a new tab)" [ref=e157] [cursor=pointer]:
+                - /url: https://github.com/karanb192/claude-code-hooks/tree/main/plugins/session-logger
+                - text: View on GitHub ↗
+        - listitem [ref=e158]:
+          - article [ref=e159]:
+            - heading "Claude Code Hooks Mastery" [level=2] [ref=e160]
+            - generic [ref=e161]: Logging & Observability
+            - paragraph [ref=e163]: Reference implementation of every hook lifecycle event, logging captured JSON payloads, plus TTS and transcript extraction.
+            - generic [ref=e164]:
+              - generic [ref=e165]: by disler
+              - link "View Claude Code Hooks Mastery on GitHub (opens in a new tab)" [ref=e166] [cursor=pointer]:
+                - /url: https://github.com/disler/claude-code-hooks-mastery
+                - text: View on GitHub ↗
+        - listitem [ref=e167]:
+          - article [ref=e168]:
+            - heading "Post-Compact Reminder" [level=2] [ref=e169]
+            - generic [ref=e170]: Context & Session
+            - paragraph [ref=e172]: Detects context compaction and injects a reminder to re-read AGENTS.md, preventing rule amnesia in long sessions.
+            - generic [ref=e173]:
+              - generic [ref=e174]: by Dicklesworthstone
+              - link "View Post-Compact Reminder on GitHub (opens in a new tab)" [ref=e175] [cursor=pointer]:
+                - /url: https://github.com/Dicklesworthstone/post_compact_reminder
+                - text: View on GitHub ↗
+        - listitem [ref=e176]:
+          - article [ref=e177]:
+            - heading "Dead-End Registry" [level=2] [ref=e178]
+            - generic [ref=e179]:
+              - generic [ref=e180]: Context & Session
+              - code [ref=e181]: UserPromptSubmit
+            - paragraph [ref=e182]: Remembers approaches you tried and reverted, and warns before Claude retries them.
+            - generic [ref=e183]:
+              - generic [ref=e184]: by karanb192
+              - link "View Dead-End Registry on GitHub (opens in a new tab)" [ref=e185] [cursor=pointer]:
+                - /url: https://github.com/karanb192/claude-code-hooks/tree/main/plugins/dead-end-registry
+                - text: View on GitHub ↗
+  - alert [ref=e186]
